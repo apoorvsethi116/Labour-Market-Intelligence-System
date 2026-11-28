@@ -1,0 +1,6 @@
+city,demanded_skill_combinations,exact_occupation_coverage,local_sector_coverage,outside_city_coverage,no_sector_coverage
+bengaluru,44,12,3,27,2
+hyderabad,41,10,2,26,3
+indore,49,15,1,30,3
+jabalpur,38,0,4,31,3
+pune,47,0,5,38,4

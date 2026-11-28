@@ -1,0 +1,16 @@
+city,sector,occupation,skill,job_posting_count,exact_occupation_courses,exact_occupation_seats,local_sector_courses,local_sector_seats,sector_courses,occupation_courses,coverage_status,planning_recommendation,data_source,is_synthetic
+bengaluru,automotive & ev,ev service technician,maintenance,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+bengaluru,renewable energy,wind turbine technician,maintenance,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+hyderabad,automotive & ev,automotive technician,maintenance,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+hyderabad,construction,electrician,testing,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+hyderabad,renewable energy,solar o&m technician,maintenance,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+indore,automotive & ev,automotive technician,maintenance,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+indore,automotive & ev,ev service technician,maintenance,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+indore,renewable energy,wind turbine technician,maintenance,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+jabalpur,automotive & ev,ev service technician,maintenance,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+jabalpur,construction,electrician,testing,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+jabalpur,renewable energy,solar o&m technician,maintenance,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+pune,automotive & ev,automotive technician,maintenance,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+pune,construction,electrician,testing,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+pune,renewable energy,solar o&m technician,maintenance,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+pune,renewable energy,wind turbine technician,maintenance,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True

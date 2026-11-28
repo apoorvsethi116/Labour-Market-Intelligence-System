@@ -1,0 +1,74 @@
+occupation,skill,job_posting_count
+Assistant Mason,bricklaying,3
+Assistant Mason,concrete mixing,3
+Assistant Mason,construction safety,3
+Assistant Mason,masonry,3
+Assistant Mason,material handling,3
+Automotive Technician,automobile repair,3
+Automotive Technician,diagnostics,3
+Automotive Technician,electrical systems,3
+Automotive Technician,engine diagnostics,3
+Automotive Technician,maintenance,3
+Automotive Technician,testing,3
+Automotive Technician,vehicle maintenance,3
+Battery Systems Technician,battery management systems,3
+Battery Systems Technician,battery technology,3
+Battery Systems Technician,electrical wiring,3
+Battery Systems Technician,lithium-ion batteries,3
+Battery Systems Technician,quality control,3
+Cloud Support Associate,aws,3
+Cloud Support Associate,cloud computing,3
+Cloud Support Associate,docker,3
+Cloud Support Associate,linux,3
+Cloud Support Associate,networking,3
+Cloud Support Associate,python,3
+Cloud Support Associate,troubleshooting,3
+Data Analyst,data cleaning,3
+Data Analyst,data visualization,3
+Data Analyst,excel,3
+Data Analyst,power bi,3
+Data Analyst,python,3
+Data Analyst,sql,3
+Data Analyst,statistics,3
+Data Analyst,tableau,3
+EV Service Technician,battery management systems,3
+EV Service Technician,diagnostics,3
+EV Service Technician,electrical wiring,3
+EV Service Technician,ev charging,3
+EV Service Technician,maintenance,3
+EV Service Technician,vehicle maintenance,3
+Electrician,circuit testing,3
+Electrician,electrical installation,3
+Electrician,electrical safety,3
+Electrician,electrical wiring,3
+Electrician,maintenance,3
+Electrician,testing,3
+Shuttering Carpenter,carpentry,3
+Shuttering Carpenter,concrete construction,3
+Shuttering Carpenter,construction safety,3
+Shuttering Carpenter,formwork,3
+Shuttering Carpenter,shuttering,3
+Software Developer,git,3
+Software Developer,java,3
+Software Developer,javascript,3
+Software Developer,python,3
+Software Developer,rest api,3
+Software Developer,software development,3
+Software Developer,sql,3
+Solar O&M Technician,electrical wiring,3
+Solar O&M Technician,inverter maintenance,3
+Solar O&M Technician,maintenance,3
+Solar O&M Technician,photovoltaic systems,3
+Solar O&M Technician,solar panel maintenance,3
+Solar O&M Technician,testing,3
+Solar PV Installer,electrical wiring,3
+Solar PV Installer,inverter installation,3
+Solar PV Installer,photovoltaic systems,3
+Solar PV Installer,solar energy systems,3
+Solar PV Installer,solar panel installation,3
+Wind Turbine Technician,electrical systems,3
+Wind Turbine Technician,maintenance,3
+Wind Turbine Technician,mechanical systems,3
+Wind Turbine Technician,preventive maintenance,3
+Wind Turbine Technician,safety inspection,3
+Wind Turbine Technician,wind turbine maintenance,3

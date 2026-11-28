@@ -1,0 +1,8 @@
+{
+    "best_candidate": "XGBoost",
+    "best_mae": 7.7571,
+    "baseline_mae": 9.236363636363636,
+    "beats_baseline": true,
+    "data_type": "Synthetic",
+    "selection_metric": "MAE"
+}

@@ -1,0 +1,220 @@
+job_id,skill,city,sector,occupation,posting_month,data_source,is_synthetic
+JOB001,automobile repair,Indore,Automotive & EV,Automotive Technician,2025-02,SYNTHETIC,True
+JOB001,diagnostics,Indore,Automotive & EV,Automotive Technician,2025-02,SYNTHETIC,True
+JOB001,electrical systems,Indore,Automotive & EV,Automotive Technician,2025-02,SYNTHETIC,True
+JOB001,engine diagnostics,Indore,Automotive & EV,Automotive Technician,2025-02,SYNTHETIC,True
+JOB001,maintenance,Indore,Automotive & EV,Automotive Technician,2025-02,SYNTHETIC,True
+JOB001,testing,Indore,Automotive & EV,Automotive Technician,2025-02,SYNTHETIC,True
+JOB001,vehicle maintenance,Indore,Automotive & EV,Automotive Technician,2025-02,SYNTHETIC,True
+JOB002,automobile repair,Pune,Automotive & EV,Automotive Technician,2025-04,SYNTHETIC,True
+JOB002,diagnostics,Pune,Automotive & EV,Automotive Technician,2025-04,SYNTHETIC,True
+JOB002,electrical systems,Pune,Automotive & EV,Automotive Technician,2025-04,SYNTHETIC,True
+JOB002,engine diagnostics,Pune,Automotive & EV,Automotive Technician,2025-04,SYNTHETIC,True
+JOB002,maintenance,Pune,Automotive & EV,Automotive Technician,2025-04,SYNTHETIC,True
+JOB002,testing,Pune,Automotive & EV,Automotive Technician,2025-04,SYNTHETIC,True
+JOB002,vehicle maintenance,Pune,Automotive & EV,Automotive Technician,2025-04,SYNTHETIC,True
+JOB003,automobile repair,Hyderabad,Automotive & EV,Automotive Technician,2025-06,SYNTHETIC,True
+JOB003,diagnostics,Hyderabad,Automotive & EV,Automotive Technician,2025-06,SYNTHETIC,True
+JOB003,electrical systems,Hyderabad,Automotive & EV,Automotive Technician,2025-06,SYNTHETIC,True
+JOB003,engine diagnostics,Hyderabad,Automotive & EV,Automotive Technician,2025-06,SYNTHETIC,True
+JOB003,maintenance,Hyderabad,Automotive & EV,Automotive Technician,2025-06,SYNTHETIC,True
+JOB003,testing,Hyderabad,Automotive & EV,Automotive Technician,2025-06,SYNTHETIC,True
+JOB003,vehicle maintenance,Hyderabad,Automotive & EV,Automotive Technician,2025-06,SYNTHETIC,True
+JOB004,battery management systems,Bengaluru,Automotive & EV,Battery Systems Technician,2025-05,SYNTHETIC,True
+JOB004,battery technology,Bengaluru,Automotive & EV,Battery Systems Technician,2025-05,SYNTHETIC,True
+JOB004,electrical wiring,Bengaluru,Automotive & EV,Battery Systems Technician,2025-05,SYNTHETIC,True
+JOB004,lithium-ion batteries,Bengaluru,Automotive & EV,Battery Systems Technician,2025-05,SYNTHETIC,True
+JOB004,quality control,Bengaluru,Automotive & EV,Battery Systems Technician,2025-05,SYNTHETIC,True
+JOB005,battery management systems,Indore,Automotive & EV,Battery Systems Technician,2025-01,SYNTHETIC,True
+JOB005,battery technology,Indore,Automotive & EV,Battery Systems Technician,2025-01,SYNTHETIC,True
+JOB005,electrical wiring,Indore,Automotive & EV,Battery Systems Technician,2025-01,SYNTHETIC,True
+JOB005,lithium-ion batteries,Indore,Automotive & EV,Battery Systems Technician,2025-01,SYNTHETIC,True
+JOB005,quality control,Indore,Automotive & EV,Battery Systems Technician,2025-01,SYNTHETIC,True
+JOB006,battery management systems,Pune,Automotive & EV,Battery Systems Technician,2025-03,SYNTHETIC,True
+JOB006,battery technology,Pune,Automotive & EV,Battery Systems Technician,2025-03,SYNTHETIC,True
+JOB006,electrical wiring,Pune,Automotive & EV,Battery Systems Technician,2025-03,SYNTHETIC,True
+JOB006,lithium-ion batteries,Pune,Automotive & EV,Battery Systems Technician,2025-03,SYNTHETIC,True
+JOB006,quality control,Pune,Automotive & EV,Battery Systems Technician,2025-03,SYNTHETIC,True
+JOB007,battery management systems,Jabalpur,Automotive & EV,EV Service Technician,2025-02,SYNTHETIC,True
+JOB007,diagnostics,Jabalpur,Automotive & EV,EV Service Technician,2025-02,SYNTHETIC,True
+JOB007,electrical wiring,Jabalpur,Automotive & EV,EV Service Technician,2025-02,SYNTHETIC,True
+JOB007,ev charging,Jabalpur,Automotive & EV,EV Service Technician,2025-02,SYNTHETIC,True
+JOB007,maintenance,Jabalpur,Automotive & EV,EV Service Technician,2025-02,SYNTHETIC,True
+JOB007,vehicle maintenance,Jabalpur,Automotive & EV,EV Service Technician,2025-02,SYNTHETIC,True
+JOB008,battery management systems,Bengaluru,Automotive & EV,EV Service Technician,2025-04,SYNTHETIC,True
+JOB008,diagnostics,Bengaluru,Automotive & EV,EV Service Technician,2025-04,SYNTHETIC,True
+JOB008,electrical wiring,Bengaluru,Automotive & EV,EV Service Technician,2025-04,SYNTHETIC,True
+JOB008,ev charging,Bengaluru,Automotive & EV,EV Service Technician,2025-04,SYNTHETIC,True
+JOB008,maintenance,Bengaluru,Automotive & EV,EV Service Technician,2025-04,SYNTHETIC,True
+JOB008,vehicle maintenance,Bengaluru,Automotive & EV,EV Service Technician,2025-04,SYNTHETIC,True
+JOB009,battery management systems,Indore,Automotive & EV,EV Service Technician,2025-06,SYNTHETIC,True
+JOB009,diagnostics,Indore,Automotive & EV,EV Service Technician,2025-06,SYNTHETIC,True
+JOB009,electrical wiring,Indore,Automotive & EV,EV Service Technician,2025-06,SYNTHETIC,True
+JOB009,ev charging,Indore,Automotive & EV,EV Service Technician,2025-06,SYNTHETIC,True
+JOB009,maintenance,Indore,Automotive & EV,EV Service Technician,2025-06,SYNTHETIC,True
+JOB009,vehicle maintenance,Indore,Automotive & EV,EV Service Technician,2025-06,SYNTHETIC,True
+JOB010,bricklaying,Hyderabad,Construction,Assistant Mason,2025-05,SYNTHETIC,True
+JOB010,concrete mixing,Hyderabad,Construction,Assistant Mason,2025-05,SYNTHETIC,True
+JOB010,construction safety,Hyderabad,Construction,Assistant Mason,2025-05,SYNTHETIC,True
+JOB010,masonry,Hyderabad,Construction,Assistant Mason,2025-05,SYNTHETIC,True
+JOB010,material handling,Hyderabad,Construction,Assistant Mason,2025-05,SYNTHETIC,True
+JOB011,bricklaying,Jabalpur,Construction,Assistant Mason,2025-01,SYNTHETIC,True
+JOB011,concrete mixing,Jabalpur,Construction,Assistant Mason,2025-01,SYNTHETIC,True
+JOB011,construction safety,Jabalpur,Construction,Assistant Mason,2025-01,SYNTHETIC,True
+JOB011,masonry,Jabalpur,Construction,Assistant Mason,2025-01,SYNTHETIC,True
+JOB011,material handling,Jabalpur,Construction,Assistant Mason,2025-01,SYNTHETIC,True
+JOB012,bricklaying,Bengaluru,Construction,Assistant Mason,2025-03,SYNTHETIC,True
+JOB012,concrete mixing,Bengaluru,Construction,Assistant Mason,2025-03,SYNTHETIC,True
+JOB012,construction safety,Bengaluru,Construction,Assistant Mason,2025-03,SYNTHETIC,True
+JOB012,masonry,Bengaluru,Construction,Assistant Mason,2025-03,SYNTHETIC,True
+JOB012,material handling,Bengaluru,Construction,Assistant Mason,2025-03,SYNTHETIC,True
+JOB013,circuit testing,Pune,Construction,Electrician,2025-02,SYNTHETIC,True
+JOB013,electrical installation,Pune,Construction,Electrician,2025-02,SYNTHETIC,True
+JOB013,electrical safety,Pune,Construction,Electrician,2025-02,SYNTHETIC,True
+JOB013,electrical wiring,Pune,Construction,Electrician,2025-02,SYNTHETIC,True
+JOB013,maintenance,Pune,Construction,Electrician,2025-02,SYNTHETIC,True
+JOB013,testing,Pune,Construction,Electrician,2025-02,SYNTHETIC,True
+JOB014,circuit testing,Hyderabad,Construction,Electrician,2025-04,SYNTHETIC,True
+JOB014,electrical installation,Hyderabad,Construction,Electrician,2025-04,SYNTHETIC,True
+JOB014,electrical safety,Hyderabad,Construction,Electrician,2025-04,SYNTHETIC,True
+JOB014,electrical wiring,Hyderabad,Construction,Electrician,2025-04,SYNTHETIC,True
+JOB014,maintenance,Hyderabad,Construction,Electrician,2025-04,SYNTHETIC,True
+JOB014,testing,Hyderabad,Construction,Electrician,2025-04,SYNTHETIC,True
+JOB015,circuit testing,Jabalpur,Construction,Electrician,2025-06,SYNTHETIC,True
+JOB015,electrical installation,Jabalpur,Construction,Electrician,2025-06,SYNTHETIC,True
+JOB015,electrical safety,Jabalpur,Construction,Electrician,2025-06,SYNTHETIC,True
+JOB015,electrical wiring,Jabalpur,Construction,Electrician,2025-06,SYNTHETIC,True
+JOB015,maintenance,Jabalpur,Construction,Electrician,2025-06,SYNTHETIC,True
+JOB015,testing,Jabalpur,Construction,Electrician,2025-06,SYNTHETIC,True
+JOB016,carpentry,Indore,Construction,Shuttering Carpenter,2025-05,SYNTHETIC,True
+JOB016,concrete construction,Indore,Construction,Shuttering Carpenter,2025-05,SYNTHETIC,True
+JOB016,construction safety,Indore,Construction,Shuttering Carpenter,2025-05,SYNTHETIC,True
+JOB016,formwork,Indore,Construction,Shuttering Carpenter,2025-05,SYNTHETIC,True
+JOB016,shuttering,Indore,Construction,Shuttering Carpenter,2025-05,SYNTHETIC,True
+JOB017,carpentry,Pune,Construction,Shuttering Carpenter,2025-01,SYNTHETIC,True
+JOB017,concrete construction,Pune,Construction,Shuttering Carpenter,2025-01,SYNTHETIC,True
+JOB017,construction safety,Pune,Construction,Shuttering Carpenter,2025-01,SYNTHETIC,True
+JOB017,formwork,Pune,Construction,Shuttering Carpenter,2025-01,SYNTHETIC,True
+JOB017,shuttering,Pune,Construction,Shuttering Carpenter,2025-01,SYNTHETIC,True
+JOB018,carpentry,Hyderabad,Construction,Shuttering Carpenter,2025-03,SYNTHETIC,True
+JOB018,concrete construction,Hyderabad,Construction,Shuttering Carpenter,2025-03,SYNTHETIC,True
+JOB018,construction safety,Hyderabad,Construction,Shuttering Carpenter,2025-03,SYNTHETIC,True
+JOB018,formwork,Hyderabad,Construction,Shuttering Carpenter,2025-03,SYNTHETIC,True
+JOB018,shuttering,Hyderabad,Construction,Shuttering Carpenter,2025-03,SYNTHETIC,True
+JOB019,aws,Bengaluru,IT,Cloud Support Associate,2025-02,SYNTHETIC,True
+JOB019,cloud computing,Bengaluru,IT,Cloud Support Associate,2025-02,SYNTHETIC,True
+JOB019,docker,Bengaluru,IT,Cloud Support Associate,2025-02,SYNTHETIC,True
+JOB019,linux,Bengaluru,IT,Cloud Support Associate,2025-02,SYNTHETIC,True
+JOB019,networking,Bengaluru,IT,Cloud Support Associate,2025-02,SYNTHETIC,True
+JOB019,python,Bengaluru,IT,Cloud Support Associate,2025-02,SYNTHETIC,True
+JOB019,troubleshooting,Bengaluru,IT,Cloud Support Associate,2025-02,SYNTHETIC,True
+JOB020,aws,Indore,IT,Cloud Support Associate,2025-04,SYNTHETIC,True
+JOB020,cloud computing,Indore,IT,Cloud Support Associate,2025-04,SYNTHETIC,True
+JOB020,docker,Indore,IT,Cloud Support Associate,2025-04,SYNTHETIC,True
+JOB020,linux,Indore,IT,Cloud Support Associate,2025-04,SYNTHETIC,True
+JOB020,networking,Indore,IT,Cloud Support Associate,2025-04,SYNTHETIC,True
+JOB020,python,Indore,IT,Cloud Support Associate,2025-04,SYNTHETIC,True
+JOB020,troubleshooting,Indore,IT,Cloud Support Associate,2025-04,SYNTHETIC,True
+JOB021,aws,Pune,IT,Cloud Support Associate,2025-06,SYNTHETIC,True
+JOB021,cloud computing,Pune,IT,Cloud Support Associate,2025-06,SYNTHETIC,True
+JOB021,docker,Pune,IT,Cloud Support Associate,2025-06,SYNTHETIC,True
+JOB021,linux,Pune,IT,Cloud Support Associate,2025-06,SYNTHETIC,True
+JOB021,networking,Pune,IT,Cloud Support Associate,2025-06,SYNTHETIC,True
+JOB021,python,Pune,IT,Cloud Support Associate,2025-06,SYNTHETIC,True
+JOB021,troubleshooting,Pune,IT,Cloud Support Associate,2025-06,SYNTHETIC,True
+JOB022,data cleaning,Jabalpur,IT,Data Analyst,2025-05,SYNTHETIC,True
+JOB022,data visualization,Jabalpur,IT,Data Analyst,2025-05,SYNTHETIC,True
+JOB022,excel,Jabalpur,IT,Data Analyst,2025-05,SYNTHETIC,True
+JOB022,power bi,Jabalpur,IT,Data Analyst,2025-05,SYNTHETIC,True
+JOB022,python,Jabalpur,IT,Data Analyst,2025-05,SYNTHETIC,True
+JOB022,sql,Jabalpur,IT,Data Analyst,2025-05,SYNTHETIC,True
+JOB022,statistics,Jabalpur,IT,Data Analyst,2025-05,SYNTHETIC,True
+JOB022,tableau,Jabalpur,IT,Data Analyst,2025-05,SYNTHETIC,True
+JOB023,data cleaning,Bengaluru,IT,Data Analyst,2025-01,SYNTHETIC,True
+JOB023,data visualization,Bengaluru,IT,Data Analyst,2025-01,SYNTHETIC,True
+JOB023,excel,Bengaluru,IT,Data Analyst,2025-01,SYNTHETIC,True
+JOB023,power bi,Bengaluru,IT,Data Analyst,2025-01,SYNTHETIC,True
+JOB023,python,Bengaluru,IT,Data Analyst,2025-01,SYNTHETIC,True
+JOB023,sql,Bengaluru,IT,Data Analyst,2025-01,SYNTHETIC,True
+JOB023,statistics,Bengaluru,IT,Data Analyst,2025-01,SYNTHETIC,True
+JOB023,tableau,Bengaluru,IT,Data Analyst,2025-01,SYNTHETIC,True
+JOB024,data cleaning,Indore,IT,Data Analyst,2025-03,SYNTHETIC,True
+JOB024,data visualization,Indore,IT,Data Analyst,2025-03,SYNTHETIC,True
+JOB024,excel,Indore,IT,Data Analyst,2025-03,SYNTHETIC,True
+JOB024,power bi,Indore,IT,Data Analyst,2025-03,SYNTHETIC,True
+JOB024,python,Indore,IT,Data Analyst,2025-03,SYNTHETIC,True
+JOB024,sql,Indore,IT,Data Analyst,2025-03,SYNTHETIC,True
+JOB024,statistics,Indore,IT,Data Analyst,2025-03,SYNTHETIC,True
+JOB024,tableau,Indore,IT,Data Analyst,2025-03,SYNTHETIC,True
+JOB025,git,Hyderabad,IT,Software Developer,2025-02,SYNTHETIC,True
+JOB025,java,Hyderabad,IT,Software Developer,2025-02,SYNTHETIC,True
+JOB025,javascript,Hyderabad,IT,Software Developer,2025-02,SYNTHETIC,True
+JOB025,python,Hyderabad,IT,Software Developer,2025-02,SYNTHETIC,True
+JOB025,rest api,Hyderabad,IT,Software Developer,2025-02,SYNTHETIC,True
+JOB025,software development,Hyderabad,IT,Software Developer,2025-02,SYNTHETIC,True
+JOB025,sql,Hyderabad,IT,Software Developer,2025-02,SYNTHETIC,True
+JOB026,git,Jabalpur,IT,Software Developer,2025-04,SYNTHETIC,True
+JOB026,java,Jabalpur,IT,Software Developer,2025-04,SYNTHETIC,True
+JOB026,javascript,Jabalpur,IT,Software Developer,2025-04,SYNTHETIC,True
+JOB026,python,Jabalpur,IT,Software Developer,2025-04,SYNTHETIC,True
+JOB026,rest api,Jabalpur,IT,Software Developer,2025-04,SYNTHETIC,True
+JOB026,software development,Jabalpur,IT,Software Developer,2025-04,SYNTHETIC,True
+JOB026,sql,Jabalpur,IT,Software Developer,2025-04,SYNTHETIC,True
+JOB027,git,Bengaluru,IT,Software Developer,2025-06,SYNTHETIC,True
+JOB027,java,Bengaluru,IT,Software Developer,2025-06,SYNTHETIC,True
+JOB027,javascript,Bengaluru,IT,Software Developer,2025-06,SYNTHETIC,True
+JOB027,python,Bengaluru,IT,Software Developer,2025-06,SYNTHETIC,True
+JOB027,rest api,Bengaluru,IT,Software Developer,2025-06,SYNTHETIC,True
+JOB027,software development,Bengaluru,IT,Software Developer,2025-06,SYNTHETIC,True
+JOB027,sql,Bengaluru,IT,Software Developer,2025-06,SYNTHETIC,True
+JOB028,electrical wiring,Pune,Renewable Energy,Solar O&M Technician,2025-05,SYNTHETIC,True
+JOB028,inverter maintenance,Pune,Renewable Energy,Solar O&M Technician,2025-05,SYNTHETIC,True
+JOB028,maintenance,Pune,Renewable Energy,Solar O&M Technician,2025-05,SYNTHETIC,True
+JOB028,photovoltaic systems,Pune,Renewable Energy,Solar O&M Technician,2025-05,SYNTHETIC,True
+JOB028,solar panel maintenance,Pune,Renewable Energy,Solar O&M Technician,2025-05,SYNTHETIC,True
+JOB028,testing,Pune,Renewable Energy,Solar O&M Technician,2025-05,SYNTHETIC,True
+JOB029,electrical wiring,Hyderabad,Renewable Energy,Solar O&M Technician,2025-01,SYNTHETIC,True
+JOB029,inverter maintenance,Hyderabad,Renewable Energy,Solar O&M Technician,2025-01,SYNTHETIC,True
+JOB029,maintenance,Hyderabad,Renewable Energy,Solar O&M Technician,2025-01,SYNTHETIC,True
+JOB029,photovoltaic systems,Hyderabad,Renewable Energy,Solar O&M Technician,2025-01,SYNTHETIC,True
+JOB029,solar panel maintenance,Hyderabad,Renewable Energy,Solar O&M Technician,2025-01,SYNTHETIC,True
+JOB029,testing,Hyderabad,Renewable Energy,Solar O&M Technician,2025-01,SYNTHETIC,True
+JOB030,electrical wiring,Jabalpur,Renewable Energy,Solar O&M Technician,2025-03,SYNTHETIC,True
+JOB030,inverter maintenance,Jabalpur,Renewable Energy,Solar O&M Technician,2025-03,SYNTHETIC,True
+JOB030,maintenance,Jabalpur,Renewable Energy,Solar O&M Technician,2025-03,SYNTHETIC,True
+JOB030,photovoltaic systems,Jabalpur,Renewable Energy,Solar O&M Technician,2025-03,SYNTHETIC,True
+JOB030,solar panel maintenance,Jabalpur,Renewable Energy,Solar O&M Technician,2025-03,SYNTHETIC,True
+JOB030,testing,Jabalpur,Renewable Energy,Solar O&M Technician,2025-03,SYNTHETIC,True
+JOB031,electrical wiring,Indore,Renewable Energy,Solar PV Installer,2025-02,SYNTHETIC,True
+JOB031,inverter installation,Indore,Renewable Energy,Solar PV Installer,2025-02,SYNTHETIC,True
+JOB031,photovoltaic systems,Indore,Renewable Energy,Solar PV Installer,2025-02,SYNTHETIC,True
+JOB031,solar energy systems,Indore,Renewable Energy,Solar PV Installer,2025-02,SYNTHETIC,True
+JOB031,solar panel installation,Indore,Renewable Energy,Solar PV Installer,2025-02,SYNTHETIC,True
+JOB032,electrical wiring,Pune,Renewable Energy,Solar PV Installer,2025-04,SYNTHETIC,True
+JOB032,inverter installation,Pune,Renewable Energy,Solar PV Installer,2025-04,SYNTHETIC,True
+JOB032,photovoltaic systems,Pune,Renewable Energy,Solar PV Installer,2025-04,SYNTHETIC,True
+JOB032,solar energy systems,Pune,Renewable Energy,Solar PV Installer,2025-04,SYNTHETIC,True
+JOB032,solar panel installation,Pune,Renewable Energy,Solar PV Installer,2025-04,SYNTHETIC,True
+JOB033,electrical wiring,Hyderabad,Renewable Energy,Solar PV Installer,2025-06,SYNTHETIC,True
+JOB033,inverter installation,Hyderabad,Renewable Energy,Solar PV Installer,2025-06,SYNTHETIC,True
+JOB033,photovoltaic systems,Hyderabad,Renewable Energy,Solar PV Installer,2025-06,SYNTHETIC,True
+JOB033,solar energy systems,Hyderabad,Renewable Energy,Solar PV Installer,2025-06,SYNTHETIC,True
+JOB033,solar panel installation,Hyderabad,Renewable Energy,Solar PV Installer,2025-06,SYNTHETIC,True
+JOB034,electrical systems,Bengaluru,Renewable Energy,Wind Turbine Technician,2025-05,SYNTHETIC,True
+JOB034,maintenance,Bengaluru,Renewable Energy,Wind Turbine Technician,2025-05,SYNTHETIC,True
+JOB034,mechanical systems,Bengaluru,Renewable Energy,Wind Turbine Technician,2025-05,SYNTHETIC,True
+JOB034,preventive maintenance,Bengaluru,Renewable Energy,Wind Turbine Technician,2025-05,SYNTHETIC,True
+JOB034,safety inspection,Bengaluru,Renewable Energy,Wind Turbine Technician,2025-05,SYNTHETIC,True
+JOB034,wind turbine maintenance,Bengaluru,Renewable Energy,Wind Turbine Technician,2025-05,SYNTHETIC,True
+JOB035,electrical systems,Indore,Renewable Energy,Wind Turbine Technician,2025-01,SYNTHETIC,True
+JOB035,maintenance,Indore,Renewable Energy,Wind Turbine Technician,2025-01,SYNTHETIC,True
+JOB035,mechanical systems,Indore,Renewable Energy,Wind Turbine Technician,2025-01,SYNTHETIC,True
+JOB035,preventive maintenance,Indore,Renewable Energy,Wind Turbine Technician,2025-01,SYNTHETIC,True
+JOB035,safety inspection,Indore,Renewable Energy,Wind Turbine Technician,2025-01,SYNTHETIC,True
+JOB035,wind turbine maintenance,Indore,Renewable Energy,Wind Turbine Technician,2025-01,SYNTHETIC,True
+JOB036,electrical systems,Pune,Renewable Energy,Wind Turbine Technician,2025-03,SYNTHETIC,True
+JOB036,maintenance,Pune,Renewable Energy,Wind Turbine Technician,2025-03,SYNTHETIC,True
+JOB036,mechanical systems,Pune,Renewable Energy,Wind Turbine Technician,2025-03,SYNTHETIC,True
+JOB036,preventive maintenance,Pune,Renewable Energy,Wind Turbine Technician,2025-03,SYNTHETIC,True
+JOB036,safety inspection,Pune,Renewable Energy,Wind Turbine Technician,2025-03,SYNTHETIC,True
+JOB036,wind turbine maintenance,Pune,Renewable Energy,Wind Turbine Technician,2025-03,SYNTHETIC,True

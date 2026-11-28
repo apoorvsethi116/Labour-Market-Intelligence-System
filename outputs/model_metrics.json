@@ -1,0 +1,10 @@
+{
+    "model": "Random Forest Regressor",
+    "data_type": "Synthetic",
+    "train_records": 720,
+    "test_records": 660,
+    "mae": 8.042198562234514,
+    "rmse": 13.449798729047517,
+    "r2_score": 0.9771738193776248,
+    "baseline_mae": 9.236363636363636
+}

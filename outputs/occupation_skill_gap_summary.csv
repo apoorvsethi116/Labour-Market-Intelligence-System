@@ -1,0 +1,27 @@
+occupation,city,demanded_skill_combinations,uncovered_skill_combinations
+automotive technician,indore,4,4
+automotive technician,pune,4,0
+backend developer,bengaluru,8,8
+backend developer,indore,8,2
+backend developer,jabalpur,8,8
+backend developer,pune,8,8
+battery engineer,bengaluru,4,4
+battery engineer,pune,4,4
+civil engineer,bengaluru,6,6
+civil engineer,jabalpur,6,1
+data analyst,hyderabad,8,8
+data analyst,pune,8,1
+ev technician,indore,5,0
+ev technician,jabalpur,5,5
+frontend developer,hyderabad,9,9
+frontend developer,indore,9,9
+frontend developer,jabalpur,9,9
+machine learning engineer,bengaluru,8,3
+machine learning engineer,hyderabad,8,8
+machine learning engineer,indore,8,8
+renewable energy engineer,hyderabad,4,0
+renewable energy engineer,jabalpur,4,4
+site supervisor,hyderabad,5,5
+site supervisor,indore,5,0
+solar technician,indore,4,4
+solar technician,jabalpur,4,0

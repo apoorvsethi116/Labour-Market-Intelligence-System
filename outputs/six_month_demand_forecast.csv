@@ -1,0 +1,361 @@
+city,sector,occupation,forecast_period,predicted_demand,predicted_demand_rounded,data_origin,forecast_step
+Bengaluru,Automotive & EV,Automotive Technician,2026-01,163.71,164,SYNTHETIC_FORECAST,1
+Bengaluru,Automotive & EV,Automotive Technician,2026-02,166.39,166,SYNTHETIC_FORECAST,2
+Bengaluru,Automotive & EV,Automotive Technician,2026-03,164.78,165,SYNTHETIC_FORECAST,3
+Bengaluru,Automotive & EV,Automotive Technician,2026-04,161.17,161,SYNTHETIC_FORECAST,4
+Bengaluru,Automotive & EV,Automotive Technician,2026-05,161.68,162,SYNTHETIC_FORECAST,5
+Bengaluru,Automotive & EV,Automotive Technician,2026-06,154.43,154,SYNTHETIC_FORECAST,6
+Bengaluru,Automotive & EV,Battery Systems Technician,2026-01,64.46,64,SYNTHETIC_FORECAST,1
+Bengaluru,Automotive & EV,Battery Systems Technician,2026-02,64.17,64,SYNTHETIC_FORECAST,2
+Bengaluru,Automotive & EV,Battery Systems Technician,2026-03,67.82,68,SYNTHETIC_FORECAST,3
+Bengaluru,Automotive & EV,Battery Systems Technician,2026-04,69.19,69,SYNTHETIC_FORECAST,4
+Bengaluru,Automotive & EV,Battery Systems Technician,2026-05,65.82,66,SYNTHETIC_FORECAST,5
+Bengaluru,Automotive & EV,Battery Systems Technician,2026-06,65.97,66,SYNTHETIC_FORECAST,6
+Bengaluru,Automotive & EV,EV Service Technician,2026-01,109.89,110,SYNTHETIC_FORECAST,1
+Bengaluru,Automotive & EV,EV Service Technician,2026-02,106.81,107,SYNTHETIC_FORECAST,2
+Bengaluru,Automotive & EV,EV Service Technician,2026-03,111.77,112,SYNTHETIC_FORECAST,3
+Bengaluru,Automotive & EV,EV Service Technician,2026-04,111.33,111,SYNTHETIC_FORECAST,4
+Bengaluru,Automotive & EV,EV Service Technician,2026-05,115.34,115,SYNTHETIC_FORECAST,5
+Bengaluru,Automotive & EV,EV Service Technician,2026-06,107.74,108,SYNTHETIC_FORECAST,6
+Bengaluru,Construction,Assistant Mason,2026-01,147.46,147,SYNTHETIC_FORECAST,1
+Bengaluru,Construction,Assistant Mason,2026-02,152.16,152,SYNTHETIC_FORECAST,2
+Bengaluru,Construction,Assistant Mason,2026-03,148.57,149,SYNTHETIC_FORECAST,3
+Bengaluru,Construction,Assistant Mason,2026-04,143.31,143,SYNTHETIC_FORECAST,4
+Bengaluru,Construction,Assistant Mason,2026-05,140.59,141,SYNTHETIC_FORECAST,5
+Bengaluru,Construction,Assistant Mason,2026-06,141.04,141,SYNTHETIC_FORECAST,6
+Bengaluru,Construction,Electrician,2026-01,205.77,206,SYNTHETIC_FORECAST,1
+Bengaluru,Construction,Electrician,2026-02,207.14,207,SYNTHETIC_FORECAST,2
+Bengaluru,Construction,Electrician,2026-03,208.21,208,SYNTHETIC_FORECAST,3
+Bengaluru,Construction,Electrician,2026-04,212.11,212,SYNTHETIC_FORECAST,4
+Bengaluru,Construction,Electrician,2026-05,208.63,209,SYNTHETIC_FORECAST,5
+Bengaluru,Construction,Electrician,2026-06,189.8,190,SYNTHETIC_FORECAST,6
+Bengaluru,Construction,Shuttering Carpenter,2026-01,92.43,92,SYNTHETIC_FORECAST,1
+Bengaluru,Construction,Shuttering Carpenter,2026-02,91.79,92,SYNTHETIC_FORECAST,2
+Bengaluru,Construction,Shuttering Carpenter,2026-03,96.85,97,SYNTHETIC_FORECAST,3
+Bengaluru,Construction,Shuttering Carpenter,2026-04,101.15,101,SYNTHETIC_FORECAST,4
+Bengaluru,Construction,Shuttering Carpenter,2026-05,95.43,95,SYNTHETIC_FORECAST,5
+Bengaluru,Construction,Shuttering Carpenter,2026-06,91.76,92,SYNTHETIC_FORECAST,6
+Bengaluru,IT,Cloud Support Associate,2026-01,144.66,145,SYNTHETIC_FORECAST,1
+Bengaluru,IT,Cloud Support Associate,2026-02,145.5,146,SYNTHETIC_FORECAST,2
+Bengaluru,IT,Cloud Support Associate,2026-03,147.28,147,SYNTHETIC_FORECAST,3
+Bengaluru,IT,Cloud Support Associate,2026-04,143.92,144,SYNTHETIC_FORECAST,4
+Bengaluru,IT,Cloud Support Associate,2026-05,138.48,138,SYNTHETIC_FORECAST,5
+Bengaluru,IT,Cloud Support Associate,2026-06,140.57,141,SYNTHETIC_FORECAST,6
+Bengaluru,IT,Data Analyst,2026-01,277.28,277,SYNTHETIC_FORECAST,1
+Bengaluru,IT,Data Analyst,2026-02,268.41,268,SYNTHETIC_FORECAST,2
+Bengaluru,IT,Data Analyst,2026-03,273.51,274,SYNTHETIC_FORECAST,3
+Bengaluru,IT,Data Analyst,2026-04,281.4,281,SYNTHETIC_FORECAST,4
+Bengaluru,IT,Data Analyst,2026-05,277.1,277,SYNTHETIC_FORECAST,5
+Bengaluru,IT,Data Analyst,2026-06,269.29,269,SYNTHETIC_FORECAST,6
+Bengaluru,IT,Software Developer,2026-01,508.68,509,SYNTHETIC_FORECAST,1
+Bengaluru,IT,Software Developer,2026-02,511.54,512,SYNTHETIC_FORECAST,2
+Bengaluru,IT,Software Developer,2026-03,514.29,514,SYNTHETIC_FORECAST,3
+Bengaluru,IT,Software Developer,2026-04,508.04,508,SYNTHETIC_FORECAST,4
+Bengaluru,IT,Software Developer,2026-05,504.37,504,SYNTHETIC_FORECAST,5
+Bengaluru,IT,Software Developer,2026-06,501.72,502,SYNTHETIC_FORECAST,6
+Bengaluru,Renewable Energy,Solar O&M Technician,2026-01,86.43,86,SYNTHETIC_FORECAST,1
+Bengaluru,Renewable Energy,Solar O&M Technician,2026-02,85.0,85,SYNTHETIC_FORECAST,2
+Bengaluru,Renewable Energy,Solar O&M Technician,2026-03,89.99,90,SYNTHETIC_FORECAST,3
+Bengaluru,Renewable Energy,Solar O&M Technician,2026-04,90.45,90,SYNTHETIC_FORECAST,4
+Bengaluru,Renewable Energy,Solar O&M Technician,2026-05,89.31,89,SYNTHETIC_FORECAST,5
+Bengaluru,Renewable Energy,Solar O&M Technician,2026-06,86.06,86,SYNTHETIC_FORECAST,6
+Bengaluru,Renewable Energy,Solar PV Installer,2026-01,147.3,147,SYNTHETIC_FORECAST,1
+Bengaluru,Renewable Energy,Solar PV Installer,2026-02,151.13,151,SYNTHETIC_FORECAST,2
+Bengaluru,Renewable Energy,Solar PV Installer,2026-03,149.12,149,SYNTHETIC_FORECAST,3
+Bengaluru,Renewable Energy,Solar PV Installer,2026-04,143.78,144,SYNTHETIC_FORECAST,4
+Bengaluru,Renewable Energy,Solar PV Installer,2026-05,139.13,139,SYNTHETIC_FORECAST,5
+Bengaluru,Renewable Energy,Solar PV Installer,2026-06,141.7,142,SYNTHETIC_FORECAST,6
+Bengaluru,Renewable Energy,Wind Turbine Technician,2026-01,37.14,37,SYNTHETIC_FORECAST,1
+Bengaluru,Renewable Energy,Wind Turbine Technician,2026-02,38.16,38,SYNTHETIC_FORECAST,2
+Bengaluru,Renewable Energy,Wind Turbine Technician,2026-03,39.05,39,SYNTHETIC_FORECAST,3
+Bengaluru,Renewable Energy,Wind Turbine Technician,2026-04,40.71,41,SYNTHETIC_FORECAST,4
+Bengaluru,Renewable Energy,Wind Turbine Technician,2026-05,40.9,41,SYNTHETIC_FORECAST,5
+Bengaluru,Renewable Energy,Wind Turbine Technician,2026-06,40.05,40,SYNTHETIC_FORECAST,6
+Hyderabad,Automotive & EV,Automotive Technician,2026-01,117.73,118,SYNTHETIC_FORECAST,1
+Hyderabad,Automotive & EV,Automotive Technician,2026-02,117.22,117,SYNTHETIC_FORECAST,2
+Hyderabad,Automotive & EV,Automotive Technician,2026-03,119.13,119,SYNTHETIC_FORECAST,3
+Hyderabad,Automotive & EV,Automotive Technician,2026-04,114.2,114,SYNTHETIC_FORECAST,4
+Hyderabad,Automotive & EV,Automotive Technician,2026-05,109.98,110,SYNTHETIC_FORECAST,5
+Hyderabad,Automotive & EV,Automotive Technician,2026-06,106.84,107,SYNTHETIC_FORECAST,6
+Hyderabad,Automotive & EV,Battery Systems Technician,2026-01,49.45,49,SYNTHETIC_FORECAST,1
+Hyderabad,Automotive & EV,Battery Systems Technician,2026-02,47.96,48,SYNTHETIC_FORECAST,2
+Hyderabad,Automotive & EV,Battery Systems Technician,2026-03,52.29,52,SYNTHETIC_FORECAST,3
+Hyderabad,Automotive & EV,Battery Systems Technician,2026-04,53.18,53,SYNTHETIC_FORECAST,4
+Hyderabad,Automotive & EV,Battery Systems Technician,2026-05,50.98,51,SYNTHETIC_FORECAST,5
+Hyderabad,Automotive & EV,Battery Systems Technician,2026-06,50.87,51,SYNTHETIC_FORECAST,6
+Hyderabad,Automotive & EV,EV Service Technician,2026-01,78.76,79,SYNTHETIC_FORECAST,1
+Hyderabad,Automotive & EV,EV Service Technician,2026-02,78.89,79,SYNTHETIC_FORECAST,2
+Hyderabad,Automotive & EV,EV Service Technician,2026-03,84.92,85,SYNTHETIC_FORECAST,3
+Hyderabad,Automotive & EV,EV Service Technician,2026-04,80.93,81,SYNTHETIC_FORECAST,4
+Hyderabad,Automotive & EV,EV Service Technician,2026-05,81.26,81,SYNTHETIC_FORECAST,5
+Hyderabad,Automotive & EV,EV Service Technician,2026-06,81.45,81,SYNTHETIC_FORECAST,6
+Hyderabad,Construction,Assistant Mason,2026-01,119.52,120,SYNTHETIC_FORECAST,1
+Hyderabad,Construction,Assistant Mason,2026-02,123.18,123,SYNTHETIC_FORECAST,2
+Hyderabad,Construction,Assistant Mason,2026-03,124.22,124,SYNTHETIC_FORECAST,3
+Hyderabad,Construction,Assistant Mason,2026-04,118.88,119,SYNTHETIC_FORECAST,4
+Hyderabad,Construction,Assistant Mason,2026-05,118.31,118,SYNTHETIC_FORECAST,5
+Hyderabad,Construction,Assistant Mason,2026-06,112.37,112,SYNTHETIC_FORECAST,6
+Hyderabad,Construction,Electrician,2026-01,168.71,169,SYNTHETIC_FORECAST,1
+Hyderabad,Construction,Electrician,2026-02,170.16,170,SYNTHETIC_FORECAST,2
+Hyderabad,Construction,Electrician,2026-03,186.59,187,SYNTHETIC_FORECAST,3
+Hyderabad,Construction,Electrician,2026-04,187.26,187,SYNTHETIC_FORECAST,4
+Hyderabad,Construction,Electrician,2026-05,191.3,191,SYNTHETIC_FORECAST,5
+Hyderabad,Construction,Electrician,2026-06,168.22,168,SYNTHETIC_FORECAST,6
+Hyderabad,Construction,Shuttering Carpenter,2026-01,71.7,72,SYNTHETIC_FORECAST,1
+Hyderabad,Construction,Shuttering Carpenter,2026-02,70.11,70,SYNTHETIC_FORECAST,2
+Hyderabad,Construction,Shuttering Carpenter,2026-03,71.39,71,SYNTHETIC_FORECAST,3
+Hyderabad,Construction,Shuttering Carpenter,2026-04,72.51,73,SYNTHETIC_FORECAST,4
+Hyderabad,Construction,Shuttering Carpenter,2026-05,71.6,72,SYNTHETIC_FORECAST,5
+Hyderabad,Construction,Shuttering Carpenter,2026-06,71.63,72,SYNTHETIC_FORECAST,6
+Hyderabad,IT,Cloud Support Associate,2026-01,108.43,108,SYNTHETIC_FORECAST,1
+Hyderabad,IT,Cloud Support Associate,2026-02,105.76,106,SYNTHETIC_FORECAST,2
+Hyderabad,IT,Cloud Support Associate,2026-03,108.44,108,SYNTHETIC_FORECAST,3
+Hyderabad,IT,Cloud Support Associate,2026-04,108.45,108,SYNTHETIC_FORECAST,4
+Hyderabad,IT,Cloud Support Associate,2026-05,109.84,110,SYNTHETIC_FORECAST,5
+Hyderabad,IT,Cloud Support Associate,2026-06,106.91,107,SYNTHETIC_FORECAST,6
+Hyderabad,IT,Data Analyst,2026-01,174.25,174,SYNTHETIC_FORECAST,1
+Hyderabad,IT,Data Analyst,2026-02,181.47,181,SYNTHETIC_FORECAST,2
+Hyderabad,IT,Data Analyst,2026-03,195.85,196,SYNTHETIC_FORECAST,3
+Hyderabad,IT,Data Analyst,2026-04,193.18,193,SYNTHETIC_FORECAST,4
+Hyderabad,IT,Data Analyst,2026-05,191.29,191,SYNTHETIC_FORECAST,5
+Hyderabad,IT,Data Analyst,2026-06,175.72,176,SYNTHETIC_FORECAST,6
+Hyderabad,IT,Software Developer,2026-01,421.69,422,SYNTHETIC_FORECAST,1
+Hyderabad,IT,Software Developer,2026-02,410.68,411,SYNTHETIC_FORECAST,2
+Hyderabad,IT,Software Developer,2026-03,416.67,417,SYNTHETIC_FORECAST,3
+Hyderabad,IT,Software Developer,2026-04,421.75,422,SYNTHETIC_FORECAST,4
+Hyderabad,IT,Software Developer,2026-05,419.36,419,SYNTHETIC_FORECAST,5
+Hyderabad,IT,Software Developer,2026-06,424.08,424,SYNTHETIC_FORECAST,6
+Hyderabad,Renewable Energy,Solar O&M Technician,2026-01,69.1,69,SYNTHETIC_FORECAST,1
+Hyderabad,Renewable Energy,Solar O&M Technician,2026-02,71.44,71,SYNTHETIC_FORECAST,2
+Hyderabad,Renewable Energy,Solar O&M Technician,2026-03,69.46,69,SYNTHETIC_FORECAST,3
+Hyderabad,Renewable Energy,Solar O&M Technician,2026-04,73.66,74,SYNTHETIC_FORECAST,4
+Hyderabad,Renewable Energy,Solar O&M Technician,2026-05,75.46,75,SYNTHETIC_FORECAST,5
+Hyderabad,Renewable Energy,Solar O&M Technician,2026-06,73.11,73,SYNTHETIC_FORECAST,6
+Hyderabad,Renewable Energy,Solar PV Installer,2026-01,122.34,122,SYNTHETIC_FORECAST,1
+Hyderabad,Renewable Energy,Solar PV Installer,2026-02,121.06,121,SYNTHETIC_FORECAST,2
+Hyderabad,Renewable Energy,Solar PV Installer,2026-03,122.23,122,SYNTHETIC_FORECAST,3
+Hyderabad,Renewable Energy,Solar PV Installer,2026-04,121.92,122,SYNTHETIC_FORECAST,4
+Hyderabad,Renewable Energy,Solar PV Installer,2026-05,118.57,119,SYNTHETIC_FORECAST,5
+Hyderabad,Renewable Energy,Solar PV Installer,2026-06,112.16,112,SYNTHETIC_FORECAST,6
+Hyderabad,Renewable Energy,Wind Turbine Technician,2026-01,30.54,31,SYNTHETIC_FORECAST,1
+Hyderabad,Renewable Energy,Wind Turbine Technician,2026-02,32.06,32,SYNTHETIC_FORECAST,2
+Hyderabad,Renewable Energy,Wind Turbine Technician,2026-03,32.09,32,SYNTHETIC_FORECAST,3
+Hyderabad,Renewable Energy,Wind Turbine Technician,2026-04,31.36,31,SYNTHETIC_FORECAST,4
+Hyderabad,Renewable Energy,Wind Turbine Technician,2026-05,32.29,32,SYNTHETIC_FORECAST,5
+Hyderabad,Renewable Energy,Wind Turbine Technician,2026-06,30.36,30,SYNTHETIC_FORECAST,6
+Indore,Automotive & EV,Automotive Technician,2026-01,77.73,78,SYNTHETIC_FORECAST,1
+Indore,Automotive & EV,Automotive Technician,2026-02,79.31,79,SYNTHETIC_FORECAST,2
+Indore,Automotive & EV,Automotive Technician,2026-03,84.24,84,SYNTHETIC_FORECAST,3
+Indore,Automotive & EV,Automotive Technician,2026-04,81.87,82,SYNTHETIC_FORECAST,4
+Indore,Automotive & EV,Automotive Technician,2026-05,81.52,82,SYNTHETIC_FORECAST,5
+Indore,Automotive & EV,Automotive Technician,2026-06,82.38,82,SYNTHETIC_FORECAST,6
+Indore,Automotive & EV,Battery Systems Technician,2026-01,27.65,28,SYNTHETIC_FORECAST,1
+Indore,Automotive & EV,Battery Systems Technician,2026-02,29.15,29,SYNTHETIC_FORECAST,2
+Indore,Automotive & EV,Battery Systems Technician,2026-03,29.12,29,SYNTHETIC_FORECAST,3
+Indore,Automotive & EV,Battery Systems Technician,2026-04,30.64,31,SYNTHETIC_FORECAST,4
+Indore,Automotive & EV,Battery Systems Technician,2026-05,32.09,32,SYNTHETIC_FORECAST,5
+Indore,Automotive & EV,Battery Systems Technician,2026-06,30.85,31,SYNTHETIC_FORECAST,6
+Indore,Automotive & EV,EV Service Technician,2026-01,46.02,46,SYNTHETIC_FORECAST,1
+Indore,Automotive & EV,EV Service Technician,2026-02,46.9,47,SYNTHETIC_FORECAST,2
+Indore,Automotive & EV,EV Service Technician,2026-03,47.81,48,SYNTHETIC_FORECAST,3
+Indore,Automotive & EV,EV Service Technician,2026-04,48.29,48,SYNTHETIC_FORECAST,4
+Indore,Automotive & EV,EV Service Technician,2026-05,47.32,47,SYNTHETIC_FORECAST,5
+Indore,Automotive & EV,EV Service Technician,2026-06,46.65,47,SYNTHETIC_FORECAST,6
+Indore,Construction,Assistant Mason,2026-01,74.14,74,SYNTHETIC_FORECAST,1
+Indore,Construction,Assistant Mason,2026-02,74.22,74,SYNTHETIC_FORECAST,2
+Indore,Construction,Assistant Mason,2026-03,73.1,73,SYNTHETIC_FORECAST,3
+Indore,Construction,Assistant Mason,2026-04,73.29,73,SYNTHETIC_FORECAST,4
+Indore,Construction,Assistant Mason,2026-05,72.89,73,SYNTHETIC_FORECAST,5
+Indore,Construction,Assistant Mason,2026-06,71.61,72,SYNTHETIC_FORECAST,6
+Indore,Construction,Electrician,2026-01,117.16,117,SYNTHETIC_FORECAST,1
+Indore,Construction,Electrician,2026-02,117.64,118,SYNTHETIC_FORECAST,2
+Indore,Construction,Electrician,2026-03,119.82,120,SYNTHETIC_FORECAST,3
+Indore,Construction,Electrician,2026-04,115.59,116,SYNTHETIC_FORECAST,4
+Indore,Construction,Electrician,2026-05,111.31,111,SYNTHETIC_FORECAST,5
+Indore,Construction,Electrician,2026-06,102.81,103,SYNTHETIC_FORECAST,6
+Indore,Construction,Shuttering Carpenter,2026-01,37.67,38,SYNTHETIC_FORECAST,1
+Indore,Construction,Shuttering Carpenter,2026-02,38.45,38,SYNTHETIC_FORECAST,2
+Indore,Construction,Shuttering Carpenter,2026-03,38.55,39,SYNTHETIC_FORECAST,3
+Indore,Construction,Shuttering Carpenter,2026-04,40.48,40,SYNTHETIC_FORECAST,4
+Indore,Construction,Shuttering Carpenter,2026-05,40.25,40,SYNTHETIC_FORECAST,5
+Indore,Construction,Shuttering Carpenter,2026-06,38.15,38,SYNTHETIC_FORECAST,6
+Indore,IT,Cloud Support Associate,2026-01,49.79,50,SYNTHETIC_FORECAST,1
+Indore,IT,Cloud Support Associate,2026-02,54.9,55,SYNTHETIC_FORECAST,2
+Indore,IT,Cloud Support Associate,2026-03,55.85,56,SYNTHETIC_FORECAST,3
+Indore,IT,Cloud Support Associate,2026-04,54.22,54,SYNTHETIC_FORECAST,4
+Indore,IT,Cloud Support Associate,2026-05,57.46,57,SYNTHETIC_FORECAST,5
+Indore,IT,Cloud Support Associate,2026-06,56.69,57,SYNTHETIC_FORECAST,6
+Indore,IT,Data Analyst,2026-01,88.27,88,SYNTHETIC_FORECAST,1
+Indore,IT,Data Analyst,2026-02,85.89,86,SYNTHETIC_FORECAST,2
+Indore,IT,Data Analyst,2026-03,89.79,90,SYNTHETIC_FORECAST,3
+Indore,IT,Data Analyst,2026-04,90.69,91,SYNTHETIC_FORECAST,4
+Indore,IT,Data Analyst,2026-05,89.65,90,SYNTHETIC_FORECAST,5
+Indore,IT,Data Analyst,2026-06,85.88,86,SYNTHETIC_FORECAST,6
+Indore,IT,Software Developer,2026-01,191.71,192,SYNTHETIC_FORECAST,1
+Indore,IT,Software Developer,2026-02,194.87,195,SYNTHETIC_FORECAST,2
+Indore,IT,Software Developer,2026-03,197.92,198,SYNTHETIC_FORECAST,3
+Indore,IT,Software Developer,2026-04,196.45,196,SYNTHETIC_FORECAST,4
+Indore,IT,Software Developer,2026-05,190.6,191,SYNTHETIC_FORECAST,5
+Indore,IT,Software Developer,2026-06,173.31,173,SYNTHETIC_FORECAST,6
+Indore,Renewable Energy,Solar O&M Technician,2026-01,37.71,38,SYNTHETIC_FORECAST,1
+Indore,Renewable Energy,Solar O&M Technician,2026-02,38.13,38,SYNTHETIC_FORECAST,2
+Indore,Renewable Energy,Solar O&M Technician,2026-03,39.37,39,SYNTHETIC_FORECAST,3
+Indore,Renewable Energy,Solar O&M Technician,2026-04,41.08,41,SYNTHETIC_FORECAST,4
+Indore,Renewable Energy,Solar O&M Technician,2026-05,40.75,41,SYNTHETIC_FORECAST,5
+Indore,Renewable Energy,Solar O&M Technician,2026-06,39.35,39,SYNTHETIC_FORECAST,6
+Indore,Renewable Energy,Solar PV Installer,2026-01,64.68,65,SYNTHETIC_FORECAST,1
+Indore,Renewable Energy,Solar PV Installer,2026-02,65.09,65,SYNTHETIC_FORECAST,2
+Indore,Renewable Energy,Solar PV Installer,2026-03,69.15,69,SYNTHETIC_FORECAST,3
+Indore,Renewable Energy,Solar PV Installer,2026-04,70.1,70,SYNTHETIC_FORECAST,4
+Indore,Renewable Energy,Solar PV Installer,2026-05,69.15,69,SYNTHETIC_FORECAST,5
+Indore,Renewable Energy,Solar PV Installer,2026-06,69.45,69,SYNTHETIC_FORECAST,6
+Indore,Renewable Energy,Wind Turbine Technician,2026-01,15.67,16,SYNTHETIC_FORECAST,1
+Indore,Renewable Energy,Wind Turbine Technician,2026-02,15.78,16,SYNTHETIC_FORECAST,2
+Indore,Renewable Energy,Wind Turbine Technician,2026-03,16.0,16,SYNTHETIC_FORECAST,3
+Indore,Renewable Energy,Wind Turbine Technician,2026-04,16.68,17,SYNTHETIC_FORECAST,4
+Indore,Renewable Energy,Wind Turbine Technician,2026-05,16.33,16,SYNTHETIC_FORECAST,5
+Indore,Renewable Energy,Wind Turbine Technician,2026-06,15.77,16,SYNTHETIC_FORECAST,6
+Jabalpur,Automotive & EV,Automotive Technician,2026-01,44.55,45,SYNTHETIC_FORECAST,1
+Jabalpur,Automotive & EV,Automotive Technician,2026-02,44.12,44,SYNTHETIC_FORECAST,2
+Jabalpur,Automotive & EV,Automotive Technician,2026-03,46.26,46,SYNTHETIC_FORECAST,3
+Jabalpur,Automotive & EV,Automotive Technician,2026-04,46.56,47,SYNTHETIC_FORECAST,4
+Jabalpur,Automotive & EV,Automotive Technician,2026-05,47.11,47,SYNTHETIC_FORECAST,5
+Jabalpur,Automotive & EV,Automotive Technician,2026-06,46.34,46,SYNTHETIC_FORECAST,6
+Jabalpur,Automotive & EV,Battery Systems Technician,2026-01,15.05,15,SYNTHETIC_FORECAST,1
+Jabalpur,Automotive & EV,Battery Systems Technician,2026-02,15.82,16,SYNTHETIC_FORECAST,2
+Jabalpur,Automotive & EV,Battery Systems Technician,2026-03,16.23,16,SYNTHETIC_FORECAST,3
+Jabalpur,Automotive & EV,Battery Systems Technician,2026-04,17.0,17,SYNTHETIC_FORECAST,4
+Jabalpur,Automotive & EV,Battery Systems Technician,2026-05,16.49,16,SYNTHETIC_FORECAST,5
+Jabalpur,Automotive & EV,Battery Systems Technician,2026-06,16.2,16,SYNTHETIC_FORECAST,6
+Jabalpur,Automotive & EV,EV Service Technician,2026-01,22.81,23,SYNTHETIC_FORECAST,1
+Jabalpur,Automotive & EV,EV Service Technician,2026-02,22.94,23,SYNTHETIC_FORECAST,2
+Jabalpur,Automotive & EV,EV Service Technician,2026-03,24.67,25,SYNTHETIC_FORECAST,3
+Jabalpur,Automotive & EV,EV Service Technician,2026-04,25.02,25,SYNTHETIC_FORECAST,4
+Jabalpur,Automotive & EV,EV Service Technician,2026-05,24.23,24,SYNTHETIC_FORECAST,5
+Jabalpur,Automotive & EV,EV Service Technician,2026-06,23.11,23,SYNTHETIC_FORECAST,6
+Jabalpur,Construction,Assistant Mason,2026-01,50.29,50,SYNTHETIC_FORECAST,1
+Jabalpur,Construction,Assistant Mason,2026-02,51.13,51,SYNTHETIC_FORECAST,2
+Jabalpur,Construction,Assistant Mason,2026-03,51.61,52,SYNTHETIC_FORECAST,3
+Jabalpur,Construction,Assistant Mason,2026-04,51.43,51,SYNTHETIC_FORECAST,4
+Jabalpur,Construction,Assistant Mason,2026-05,50.41,50,SYNTHETIC_FORECAST,5
+Jabalpur,Construction,Assistant Mason,2026-06,49.32,49,SYNTHETIC_FORECAST,6
+Jabalpur,Construction,Electrician,2026-01,62.55,63,SYNTHETIC_FORECAST,1
+Jabalpur,Construction,Electrician,2026-02,63.99,64,SYNTHETIC_FORECAST,2
+Jabalpur,Construction,Electrician,2026-03,68.5,69,SYNTHETIC_FORECAST,3
+Jabalpur,Construction,Electrician,2026-04,68.68,69,SYNTHETIC_FORECAST,4
+Jabalpur,Construction,Electrician,2026-05,65.93,66,SYNTHETIC_FORECAST,5
+Jabalpur,Construction,Electrician,2026-06,65.33,65,SYNTHETIC_FORECAST,6
+Jabalpur,Construction,Shuttering Carpenter,2026-01,23.97,24,SYNTHETIC_FORECAST,1
+Jabalpur,Construction,Shuttering Carpenter,2026-02,23.99,24,SYNTHETIC_FORECAST,2
+Jabalpur,Construction,Shuttering Carpenter,2026-03,24.6,25,SYNTHETIC_FORECAST,3
+Jabalpur,Construction,Shuttering Carpenter,2026-04,25.07,25,SYNTHETIC_FORECAST,4
+Jabalpur,Construction,Shuttering Carpenter,2026-05,24.33,24,SYNTHETIC_FORECAST,5
+Jabalpur,Construction,Shuttering Carpenter,2026-06,23.11,23,SYNTHETIC_FORECAST,6
+Jabalpur,IT,Cloud Support Associate,2026-01,24.04,24,SYNTHETIC_FORECAST,1
+Jabalpur,IT,Cloud Support Associate,2026-02,23.98,24,SYNTHETIC_FORECAST,2
+Jabalpur,IT,Cloud Support Associate,2026-03,24.37,24,SYNTHETIC_FORECAST,3
+Jabalpur,IT,Cloud Support Associate,2026-04,24.83,25,SYNTHETIC_FORECAST,4
+Jabalpur,IT,Cloud Support Associate,2026-05,24.1,24,SYNTHETIC_FORECAST,5
+Jabalpur,IT,Cloud Support Associate,2026-06,23.06,23,SYNTHETIC_FORECAST,6
+Jabalpur,IT,Data Analyst,2026-01,42.35,42,SYNTHETIC_FORECAST,1
+Jabalpur,IT,Data Analyst,2026-02,46.57,47,SYNTHETIC_FORECAST,2
+Jabalpur,IT,Data Analyst,2026-03,46.17,46,SYNTHETIC_FORECAST,3
+Jabalpur,IT,Data Analyst,2026-04,46.31,46,SYNTHETIC_FORECAST,4
+Jabalpur,IT,Data Analyst,2026-05,46.28,46,SYNTHETIC_FORECAST,5
+Jabalpur,IT,Data Analyst,2026-06,45.5,46,SYNTHETIC_FORECAST,6
+Jabalpur,IT,Software Developer,2026-01,91.54,92,SYNTHETIC_FORECAST,1
+Jabalpur,IT,Software Developer,2026-02,90.46,90,SYNTHETIC_FORECAST,2
+Jabalpur,IT,Software Developer,2026-03,92.65,93,SYNTHETIC_FORECAST,3
+Jabalpur,IT,Software Developer,2026-04,96.94,97,SYNTHETIC_FORECAST,4
+Jabalpur,IT,Software Developer,2026-05,91.61,92,SYNTHETIC_FORECAST,5
+Jabalpur,IT,Software Developer,2026-06,87.25,87,SYNTHETIC_FORECAST,6
+Jabalpur,Renewable Energy,Solar O&M Technician,2026-01,19.96,20,SYNTHETIC_FORECAST,1
+Jabalpur,Renewable Energy,Solar O&M Technician,2026-02,20.41,20,SYNTHETIC_FORECAST,2
+Jabalpur,Renewable Energy,Solar O&M Technician,2026-03,20.63,21,SYNTHETIC_FORECAST,3
+Jabalpur,Renewable Energy,Solar O&M Technician,2026-04,21.56,22,SYNTHETIC_FORECAST,4
+Jabalpur,Renewable Energy,Solar O&M Technician,2026-05,21.75,22,SYNTHETIC_FORECAST,5
+Jabalpur,Renewable Energy,Solar O&M Technician,2026-06,20.83,21,SYNTHETIC_FORECAST,6
+Jabalpur,Renewable Energy,Solar PV Installer,2026-01,35.08,35,SYNTHETIC_FORECAST,1
+Jabalpur,Renewable Energy,Solar PV Installer,2026-02,37.1,37,SYNTHETIC_FORECAST,2
+Jabalpur,Renewable Energy,Solar PV Installer,2026-03,38.78,39,SYNTHETIC_FORECAST,3
+Jabalpur,Renewable Energy,Solar PV Installer,2026-04,39.5,40,SYNTHETIC_FORECAST,4
+Jabalpur,Renewable Energy,Solar PV Installer,2026-05,41.33,41,SYNTHETIC_FORECAST,5
+Jabalpur,Renewable Energy,Solar PV Installer,2026-06,39.71,40,SYNTHETIC_FORECAST,6
+Jabalpur,Renewable Energy,Wind Turbine Technician,2026-01,10.91,11,SYNTHETIC_FORECAST,1
+Jabalpur,Renewable Energy,Wind Turbine Technician,2026-02,11.0,11,SYNTHETIC_FORECAST,2
+Jabalpur,Renewable Energy,Wind Turbine Technician,2026-03,11.62,12,SYNTHETIC_FORECAST,3
+Jabalpur,Renewable Energy,Wind Turbine Technician,2026-04,12.0,12,SYNTHETIC_FORECAST,4
+Jabalpur,Renewable Energy,Wind Turbine Technician,2026-05,12.84,13,SYNTHETIC_FORECAST,5
+Jabalpur,Renewable Energy,Wind Turbine Technician,2026-06,11.84,12,SYNTHETIC_FORECAST,6
+Pune,Automotive & EV,Automotive Technician,2026-01,162.9,163,SYNTHETIC_FORECAST,1
+Pune,Automotive & EV,Automotive Technician,2026-02,166.62,167,SYNTHETIC_FORECAST,2
+Pune,Automotive & EV,Automotive Technician,2026-03,165.0,165,SYNTHETIC_FORECAST,3
+Pune,Automotive & EV,Automotive Technician,2026-04,161.55,162,SYNTHETIC_FORECAST,4
+Pune,Automotive & EV,Automotive Technician,2026-05,162.0,162,SYNTHETIC_FORECAST,5
+Pune,Automotive & EV,Automotive Technician,2026-06,156.45,156,SYNTHETIC_FORECAST,6
+Pune,Automotive & EV,Battery Systems Technician,2026-01,67.08,67,SYNTHETIC_FORECAST,1
+Pune,Automotive & EV,Battery Systems Technician,2026-02,68.81,69,SYNTHETIC_FORECAST,2
+Pune,Automotive & EV,Battery Systems Technician,2026-03,67.94,68,SYNTHETIC_FORECAST,3
+Pune,Automotive & EV,Battery Systems Technician,2026-04,69.78,70,SYNTHETIC_FORECAST,4
+Pune,Automotive & EV,Battery Systems Technician,2026-05,67.73,68,SYNTHETIC_FORECAST,5
+Pune,Automotive & EV,Battery Systems Technician,2026-06,66.55,67,SYNTHETIC_FORECAST,6
+Pune,Automotive & EV,EV Service Technician,2026-01,120.06,120,SYNTHETIC_FORECAST,1
+Pune,Automotive & EV,EV Service Technician,2026-02,124.24,124,SYNTHETIC_FORECAST,2
+Pune,Automotive & EV,EV Service Technician,2026-03,123.9,124,SYNTHETIC_FORECAST,3
+Pune,Automotive & EV,EV Service Technician,2026-04,122.78,123,SYNTHETIC_FORECAST,4
+Pune,Automotive & EV,EV Service Technician,2026-05,121.8,122,SYNTHETIC_FORECAST,5
+Pune,Automotive & EV,EV Service Technician,2026-06,116.56,117,SYNTHETIC_FORECAST,6
+Pune,Construction,Assistant Mason,2026-01,123.25,123,SYNTHETIC_FORECAST,1
+Pune,Construction,Assistant Mason,2026-02,126.36,126,SYNTHETIC_FORECAST,2
+Pune,Construction,Assistant Mason,2026-03,125.17,125,SYNTHETIC_FORECAST,3
+Pune,Construction,Assistant Mason,2026-04,120.81,121,SYNTHETIC_FORECAST,4
+Pune,Construction,Assistant Mason,2026-05,121.06,121,SYNTHETIC_FORECAST,5
+Pune,Construction,Assistant Mason,2026-06,117.53,118,SYNTHETIC_FORECAST,6
+Pune,Construction,Electrician,2026-01,158.87,159,SYNTHETIC_FORECAST,1
+Pune,Construction,Electrician,2026-02,166.57,167,SYNTHETIC_FORECAST,2
+Pune,Construction,Electrician,2026-03,158.44,158,SYNTHETIC_FORECAST,3
+Pune,Construction,Electrician,2026-04,156.88,157,SYNTHETIC_FORECAST,4
+Pune,Construction,Electrician,2026-05,153.13,153,SYNTHETIC_FORECAST,5
+Pune,Construction,Electrician,2026-06,146.69,147,SYNTHETIC_FORECAST,6
+Pune,Construction,Shuttering Carpenter,2026-01,62.93,63,SYNTHETIC_FORECAST,1
+Pune,Construction,Shuttering Carpenter,2026-02,63.69,64,SYNTHETIC_FORECAST,2
+Pune,Construction,Shuttering Carpenter,2026-03,65.27,65,SYNTHETIC_FORECAST,3
+Pune,Construction,Shuttering Carpenter,2026-04,64.78,65,SYNTHETIC_FORECAST,4
+Pune,Construction,Shuttering Carpenter,2026-05,63.41,63,SYNTHETIC_FORECAST,5
+Pune,Construction,Shuttering Carpenter,2026-06,60.74,61,SYNTHETIC_FORECAST,6
+Pune,IT,Cloud Support Associate,2026-01,86.49,86,SYNTHETIC_FORECAST,1
+Pune,IT,Cloud Support Associate,2026-02,84.51,85,SYNTHETIC_FORECAST,2
+Pune,IT,Cloud Support Associate,2026-03,88.6,89,SYNTHETIC_FORECAST,3
+Pune,IT,Cloud Support Associate,2026-04,86.63,87,SYNTHETIC_FORECAST,4
+Pune,IT,Cloud Support Associate,2026-05,85.33,85,SYNTHETIC_FORECAST,5
+Pune,IT,Cloud Support Associate,2026-06,82.75,83,SYNTHETIC_FORECAST,6
+Pune,IT,Data Analyst,2026-01,154.12,154,SYNTHETIC_FORECAST,1
+Pune,IT,Data Analyst,2026-02,159.65,160,SYNTHETIC_FORECAST,2
+Pune,IT,Data Analyst,2026-03,151.25,151,SYNTHETIC_FORECAST,3
+Pune,IT,Data Analyst,2026-04,150.37,150,SYNTHETIC_FORECAST,4
+Pune,IT,Data Analyst,2026-05,149.2,149,SYNTHETIC_FORECAST,5
+Pune,IT,Data Analyst,2026-06,139.98,140,SYNTHETIC_FORECAST,6
+Pune,IT,Software Developer,2026-01,357.22,357,SYNTHETIC_FORECAST,1
+Pune,IT,Software Developer,2026-02,349.38,349,SYNTHETIC_FORECAST,2
+Pune,IT,Software Developer,2026-03,355.01,355,SYNTHETIC_FORECAST,3
+Pune,IT,Software Developer,2026-04,350.87,351,SYNTHETIC_FORECAST,4
+Pune,IT,Software Developer,2026-05,334.38,334,SYNTHETIC_FORECAST,5
+Pune,IT,Software Developer,2026-06,334.72,335,SYNTHETIC_FORECAST,6
+Pune,Renewable Energy,Solar O&M Technician,2026-01,58.51,59,SYNTHETIC_FORECAST,1
+Pune,Renewable Energy,Solar O&M Technician,2026-02,62.02,62,SYNTHETIC_FORECAST,2
+Pune,Renewable Energy,Solar O&M Technician,2026-03,66.98,67,SYNTHETIC_FORECAST,3
+Pune,Renewable Energy,Solar O&M Technician,2026-04,68.19,68,SYNTHETIC_FORECAST,4
+Pune,Renewable Energy,Solar O&M Technician,2026-05,66.67,67,SYNTHETIC_FORECAST,5
+Pune,Renewable Energy,Solar O&M Technician,2026-06,62.61,63,SYNTHETIC_FORECAST,6
+Pune,Renewable Energy,Solar PV Installer,2026-01,112.51,113,SYNTHETIC_FORECAST,1
+Pune,Renewable Energy,Solar PV Installer,2026-02,109.45,109,SYNTHETIC_FORECAST,2
+Pune,Renewable Energy,Solar PV Installer,2026-03,112.11,112,SYNTHETIC_FORECAST,3
+Pune,Renewable Energy,Solar PV Installer,2026-04,120.4,120,SYNTHETIC_FORECAST,4
+Pune,Renewable Energy,Solar PV Installer,2026-05,116.98,117,SYNTHETIC_FORECAST,5
+Pune,Renewable Energy,Solar PV Installer,2026-06,108.31,108,SYNTHETIC_FORECAST,6
+Pune,Renewable Energy,Wind Turbine Technician,2026-01,26.74,27,SYNTHETIC_FORECAST,1
+Pune,Renewable Energy,Wind Turbine Technician,2026-02,27.66,28,SYNTHETIC_FORECAST,2
+Pune,Renewable Energy,Wind Turbine Technician,2026-03,28.58,29,SYNTHETIC_FORECAST,3
+Pune,Renewable Energy,Wind Turbine Technician,2026-04,29.23,29,SYNTHETIC_FORECAST,4
+Pune,Renewable Energy,Wind Turbine Technician,2026-05,30.67,31,SYNTHETIC_FORECAST,5
+Pune,Renewable Energy,Wind Turbine Technician,2026-06,29.43,29,SYNTHETIC_FORECAST,6

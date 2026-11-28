@@ -1,0 +1,187 @@
+posting_month,skill,job_posting_count
+2025-01,battery management systems,1
+2025-01,battery technology,1
+2025-01,bricklaying,1
+2025-01,carpentry,1
+2025-01,concrete construction,1
+2025-01,concrete mixing,1
+2025-01,construction safety,2
+2025-01,data cleaning,1
+2025-01,data visualization,1
+2025-01,electrical systems,1
+2025-01,electrical wiring,2
+2025-01,excel,1
+2025-01,formwork,1
+2025-01,inverter maintenance,1
+2025-01,lithium-ion batteries,1
+2025-01,maintenance,2
+2025-01,masonry,1
+2025-01,material handling,1
+2025-01,mechanical systems,1
+2025-01,photovoltaic systems,1
+2025-01,power bi,1
+2025-01,preventive maintenance,1
+2025-01,python,1
+2025-01,quality control,1
+2025-01,safety inspection,1
+2025-01,shuttering,1
+2025-01,solar panel maintenance,1
+2025-01,sql,1
+2025-01,statistics,1
+2025-01,tableau,1
+2025-01,testing,1
+2025-01,wind turbine maintenance,1
+2025-02,automobile repair,1
+2025-02,aws,1
+2025-02,battery management systems,1
+2025-02,circuit testing,1
+2025-02,cloud computing,1
+2025-02,diagnostics,2
+2025-02,docker,1
+2025-02,electrical installation,1
+2025-02,electrical safety,1
+2025-02,electrical systems,1
+2025-02,electrical wiring,3
+2025-02,engine diagnostics,1
+2025-02,ev charging,1
+2025-02,git,1
+2025-02,inverter installation,1
+2025-02,java,1
+2025-02,javascript,1
+2025-02,linux,1
+2025-02,maintenance,3
+2025-02,networking,1
+2025-02,photovoltaic systems,1
+2025-02,python,2
+2025-02,rest api,1
+2025-02,software development,1
+2025-02,solar energy systems,1
+2025-02,solar panel installation,1
+2025-02,sql,1
+2025-02,testing,2
+2025-02,troubleshooting,1
+2025-02,vehicle maintenance,2
+2025-03,battery management systems,1
+2025-03,battery technology,1
+2025-03,bricklaying,1
+2025-03,carpentry,1
+2025-03,concrete construction,1
+2025-03,concrete mixing,1
+2025-03,construction safety,2
+2025-03,data cleaning,1
+2025-03,data visualization,1
+2025-03,electrical systems,1
+2025-03,electrical wiring,2
+2025-03,excel,1
+2025-03,formwork,1
+2025-03,inverter maintenance,1
+2025-03,lithium-ion batteries,1
+2025-03,maintenance,2
+2025-03,masonry,1
+2025-03,material handling,1
+2025-03,mechanical systems,1
+2025-03,photovoltaic systems,1
+2025-03,power bi,1
+2025-03,preventive maintenance,1
+2025-03,python,1
+2025-03,quality control,1
+2025-03,safety inspection,1
+2025-03,shuttering,1
+2025-03,solar panel maintenance,1
+2025-03,sql,1
+2025-03,statistics,1
+2025-03,tableau,1
+2025-03,testing,1
+2025-03,wind turbine maintenance,1
+2025-04,automobile repair,1
+2025-04,aws,1
+2025-04,battery management systems,1
+2025-04,circuit testing,1
+2025-04,cloud computing,1
+2025-04,diagnostics,2
+2025-04,docker,1
+2025-04,electrical installation,1
+2025-04,electrical safety,1
+2025-04,electrical systems,1
+2025-04,electrical wiring,3
+2025-04,engine diagnostics,1
+2025-04,ev charging,1
+2025-04,git,1
+2025-04,inverter installation,1
+2025-04,java,1
+2025-04,javascript,1
+2025-04,linux,1
+2025-04,maintenance,3
+2025-04,networking,1
+2025-04,photovoltaic systems,1
+2025-04,python,2
+2025-04,rest api,1
+2025-04,software development,1
+2025-04,solar energy systems,1
+2025-04,solar panel installation,1
+2025-04,sql,1
+2025-04,testing,2
+2025-04,troubleshooting,1
+2025-04,vehicle maintenance,2
+2025-05,battery management systems,1
+2025-05,battery technology,1
+2025-05,bricklaying,1
+2025-05,carpentry,1
+2025-05,concrete construction,1
+2025-05,concrete mixing,1
+2025-05,construction safety,2
+2025-05,data cleaning,1
+2025-05,data visualization,1
+2025-05,electrical systems,1
+2025-05,electrical wiring,2
+2025-05,excel,1
+2025-05,formwork,1
+2025-05,inverter maintenance,1
+2025-05,lithium-ion batteries,1
+2025-05,maintenance,2
+2025-05,masonry,1
+2025-05,material handling,1
+2025-05,mechanical systems,1
+2025-05,photovoltaic systems,1
+2025-05,power bi,1
+2025-05,preventive maintenance,1
+2025-05,python,1
+2025-05,quality control,1
+2025-05,safety inspection,1
+2025-05,shuttering,1
+2025-05,solar panel maintenance,1
+2025-05,sql,1
+2025-05,statistics,1
+2025-05,tableau,1
+2025-05,testing,1
+2025-05,wind turbine maintenance,1
+2025-06,automobile repair,1
+2025-06,aws,1
+2025-06,battery management systems,1
+2025-06,circuit testing,1
+2025-06,cloud computing,1
+2025-06,diagnostics,2
+2025-06,docker,1
+2025-06,electrical installation,1
+2025-06,electrical safety,1
+2025-06,electrical systems,1
+2025-06,electrical wiring,3
+2025-06,engine diagnostics,1
+2025-06,ev charging,1
+2025-06,git,1
+2025-06,inverter installation,1
+2025-06,java,1
+2025-06,javascript,1
+2025-06,linux,1
+2025-06,maintenance,3
+2025-06,networking,1
+2025-06,photovoltaic systems,1
+2025-06,python,2
+2025-06,rest api,1
+2025-06,software development,1
+2025-06,solar energy systems,1
+2025-06,solar panel installation,1
+2025-06,sql,1
+2025-06,testing,2
+2025-06,troubleshooting,1
+2025-06,vehicle maintenance,2

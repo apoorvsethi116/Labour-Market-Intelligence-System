@@ -1,0 +1,23 @@
+{
+    "selected_model": "Random Forest",
+    "validation_results": [
+        {
+            "Model": "Linear Regression",
+            "Validation_MAE": 33.899251929228015
+        },
+        {
+            "Model": "Random Forest",
+            "Validation_MAE": 8.860177034708927
+        },
+        {
+            "Model": "XGBoost",
+            "Validation_MAE": 9.046245765686034
+        }
+    ],
+    "final_test_mae": 8.042198562234512,
+    "final_test_rmse": 13.449798729047515,
+    "final_test_r2": 0.9771738193776248,
+    "baseline_mae": 9.236363636363636,
+    "beats_baseline": true,
+    "data_type": "Synthetic"
+}

@@ -1,0 +1,220 @@
+city,sector,occupation,skill,job_posting_count,exact_occupation_courses,exact_occupation_seats,local_sector_courses,local_sector_seats,sector_courses,occupation_courses,coverage_status,planning_recommendation,data_source,is_synthetic
+bengaluru,automotive & ev,battery systems technician,battery management systems,1,0,0,0,0,2,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+bengaluru,automotive & ev,battery systems technician,battery technology,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+bengaluru,automotive & ev,battery systems technician,electrical wiring,1,0,0,0,0,2,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+bengaluru,automotive & ev,battery systems technician,lithium-ion batteries,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+bengaluru,automotive & ev,battery systems technician,quality control,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+bengaluru,automotive & ev,ev service technician,battery management systems,1,0,0,0,0,2,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+bengaluru,automotive & ev,ev service technician,diagnostics,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+bengaluru,automotive & ev,ev service technician,electrical wiring,1,0,0,0,0,2,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+bengaluru,automotive & ev,ev service technician,ev charging,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+bengaluru,automotive & ev,ev service technician,maintenance,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+bengaluru,automotive & ev,ev service technician,vehicle maintenance,1,0,0,0,0,2,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+bengaluru,construction,assistant mason,bricklaying,1,1,100,1,100,1,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+bengaluru,construction,assistant mason,concrete mixing,1,1,100,1,100,1,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+bengaluru,construction,assistant mason,construction safety,1,1,100,1,100,2,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+bengaluru,construction,assistant mason,masonry,1,1,100,1,100,1,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+bengaluru,construction,assistant mason,material handling,1,1,100,1,100,1,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+bengaluru,it,cloud support associate,aws,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+bengaluru,it,cloud support associate,cloud computing,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+bengaluru,it,cloud support associate,docker,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+bengaluru,it,cloud support associate,linux,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+bengaluru,it,cloud support associate,networking,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+bengaluru,it,cloud support associate,python,1,0,0,1,125,3,1,LOCAL SECTOR COVERAGE,An occupation-aligned course exists elsewhere. Review local access and course availability.,SYNTHETIC,True
+bengaluru,it,cloud support associate,troubleshooting,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+bengaluru,it,data analyst,data cleaning,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+bengaluru,it,data analyst,data visualization,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+bengaluru,it,data analyst,excel,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+bengaluru,it,data analyst,power bi,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+bengaluru,it,data analyst,python,1,0,0,1,125,3,1,LOCAL SECTOR COVERAGE,An occupation-aligned course exists elsewhere. Review local access and course availability.,SYNTHETIC,True
+bengaluru,it,data analyst,sql,1,0,0,1,125,2,1,LOCAL SECTOR COVERAGE,An occupation-aligned course exists elsewhere. Review local access and course availability.,SYNTHETIC,True
+bengaluru,it,data analyst,statistics,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+bengaluru,it,data analyst,tableau,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+bengaluru,it,software developer,git,1,1,125,1,125,1,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+bengaluru,it,software developer,java,1,1,125,1,125,1,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+bengaluru,it,software developer,javascript,1,1,125,1,125,1,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+bengaluru,it,software developer,python,1,1,125,1,125,3,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+bengaluru,it,software developer,rest api,1,1,125,1,125,1,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+bengaluru,it,software developer,software development,1,1,125,1,125,1,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+bengaluru,it,software developer,sql,1,1,125,1,125,2,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+bengaluru,renewable energy,wind turbine technician,electrical systems,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+bengaluru,renewable energy,wind turbine technician,maintenance,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+bengaluru,renewable energy,wind turbine technician,mechanical systems,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+bengaluru,renewable energy,wind turbine technician,preventive maintenance,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+bengaluru,renewable energy,wind turbine technician,safety inspection,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+bengaluru,renewable energy,wind turbine technician,wind turbine maintenance,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+hyderabad,automotive & ev,automotive technician,automobile repair,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+hyderabad,automotive & ev,automotive technician,diagnostics,1,0,0,0,0,1,0,SECTOR COVERAGE OUTSIDE CITY,Review whether local training provision should be expanded for this skill.,SYNTHETIC,True
+hyderabad,automotive & ev,automotive technician,electrical systems,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+hyderabad,automotive & ev,automotive technician,engine diagnostics,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+hyderabad,automotive & ev,automotive technician,maintenance,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+hyderabad,automotive & ev,automotive technician,testing,1,0,0,0,0,2,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+hyderabad,automotive & ev,automotive technician,vehicle maintenance,1,0,0,0,0,2,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+hyderabad,construction,assistant mason,bricklaying,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+hyderabad,construction,assistant mason,concrete mixing,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+hyderabad,construction,assistant mason,construction safety,1,0,0,0,0,2,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+hyderabad,construction,assistant mason,masonry,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+hyderabad,construction,assistant mason,material handling,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+hyderabad,construction,electrician,circuit testing,1,1,105,1,105,1,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+hyderabad,construction,electrician,electrical installation,1,1,105,1,105,1,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+hyderabad,construction,electrician,electrical safety,1,1,105,1,105,1,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+hyderabad,construction,electrician,electrical wiring,1,1,105,1,105,1,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+hyderabad,construction,electrician,maintenance,1,1,105,1,105,1,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+hyderabad,construction,electrician,testing,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+hyderabad,construction,shuttering carpenter,carpentry,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+hyderabad,construction,shuttering carpenter,concrete construction,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+hyderabad,construction,shuttering carpenter,construction safety,1,0,0,0,0,2,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+hyderabad,construction,shuttering carpenter,formwork,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+hyderabad,construction,shuttering carpenter,shuttering,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+hyderabad,it,software developer,git,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+hyderabad,it,software developer,java,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+hyderabad,it,software developer,javascript,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+hyderabad,it,software developer,python,1,0,0,0,0,3,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+hyderabad,it,software developer,rest api,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+hyderabad,it,software developer,software development,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+hyderabad,it,software developer,sql,1,0,0,0,0,2,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+hyderabad,renewable energy,solar o&m technician,electrical wiring,1,1,130,1,130,2,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+hyderabad,renewable energy,solar o&m technician,inverter maintenance,1,1,130,1,130,1,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+hyderabad,renewable energy,solar o&m technician,maintenance,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+hyderabad,renewable energy,solar o&m technician,photovoltaic systems,1,1,130,1,130,2,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+hyderabad,renewable energy,solar o&m technician,solar panel maintenance,1,1,130,1,130,1,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+hyderabad,renewable energy,solar o&m technician,testing,1,1,130,1,130,1,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+hyderabad,renewable energy,solar pv installer,electrical wiring,1,0,0,1,130,2,1,LOCAL SECTOR COVERAGE,An occupation-aligned course exists elsewhere. Review local access and course availability.,SYNTHETIC,True
+hyderabad,renewable energy,solar pv installer,inverter installation,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+hyderabad,renewable energy,solar pv installer,photovoltaic systems,1,0,0,1,130,2,1,LOCAL SECTOR COVERAGE,An occupation-aligned course exists elsewhere. Review local access and course availability.,SYNTHETIC,True
+hyderabad,renewable energy,solar pv installer,solar energy systems,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+hyderabad,renewable energy,solar pv installer,solar panel installation,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,automotive & ev,automotive technician,automobile repair,1,1,85,1,85,1,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+indore,automotive & ev,automotive technician,diagnostics,1,0,0,0,0,1,0,SECTOR COVERAGE OUTSIDE CITY,Review whether local training provision should be expanded for this skill.,SYNTHETIC,True
+indore,automotive & ev,automotive technician,electrical systems,1,1,85,1,85,1,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+indore,automotive & ev,automotive technician,engine diagnostics,1,1,85,1,85,1,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+indore,automotive & ev,automotive technician,maintenance,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+indore,automotive & ev,automotive technician,testing,1,1,85,1,85,2,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+indore,automotive & ev,automotive technician,vehicle maintenance,1,1,85,1,85,2,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+indore,automotive & ev,battery systems technician,battery management systems,1,0,0,0,0,2,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,automotive & ev,battery systems technician,battery technology,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,automotive & ev,battery systems technician,electrical wiring,1,0,0,0,0,2,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,automotive & ev,battery systems technician,lithium-ion batteries,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,automotive & ev,battery systems technician,quality control,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,automotive & ev,ev service technician,battery management systems,1,0,0,0,0,2,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,automotive & ev,ev service technician,diagnostics,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,automotive & ev,ev service technician,electrical wiring,1,0,0,0,0,2,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,automotive & ev,ev service technician,ev charging,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,automotive & ev,ev service technician,maintenance,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+indore,automotive & ev,ev service technician,vehicle maintenance,1,0,0,1,85,2,1,LOCAL SECTOR COVERAGE,An occupation-aligned course exists elsewhere. Review local access and course availability.,SYNTHETIC,True
+indore,construction,shuttering carpenter,carpentry,1,1,110,1,110,1,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+indore,construction,shuttering carpenter,concrete construction,1,1,110,1,110,1,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+indore,construction,shuttering carpenter,construction safety,1,1,110,1,110,2,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+indore,construction,shuttering carpenter,formwork,1,1,110,1,110,1,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+indore,construction,shuttering carpenter,shuttering,1,1,110,1,110,1,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+indore,it,cloud support associate,aws,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,it,cloud support associate,cloud computing,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,it,cloud support associate,docker,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,it,cloud support associate,linux,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,it,cloud support associate,networking,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,it,cloud support associate,python,1,0,0,0,0,3,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,it,cloud support associate,troubleshooting,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,it,data analyst,data cleaning,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,it,data analyst,data visualization,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,it,data analyst,excel,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,it,data analyst,power bi,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,it,data analyst,python,1,0,0,0,0,3,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,it,data analyst,sql,1,0,0,0,0,2,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,it,data analyst,statistics,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,it,data analyst,tableau,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,renewable energy,solar pv installer,electrical wiring,1,1,135,1,135,2,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+indore,renewable energy,solar pv installer,inverter installation,1,1,135,1,135,1,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+indore,renewable energy,solar pv installer,photovoltaic systems,1,1,135,1,135,2,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+indore,renewable energy,solar pv installer,solar energy systems,1,1,135,1,135,1,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+indore,renewable energy,solar pv installer,solar panel installation,1,1,135,1,135,1,1,EXACT OCCUPATION COVERAGE,Review existing occupation-specific course capacity and curriculum alignment.,SYNTHETIC,True
+indore,renewable energy,wind turbine technician,electrical systems,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,renewable energy,wind turbine technician,maintenance,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+indore,renewable energy,wind turbine technician,mechanical systems,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,renewable energy,wind turbine technician,preventive maintenance,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,renewable energy,wind turbine technician,safety inspection,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+indore,renewable energy,wind turbine technician,wind turbine maintenance,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,automotive & ev,ev service technician,battery management systems,1,0,0,1,90,2,1,LOCAL SECTOR COVERAGE,An occupation-aligned course exists elsewhere. Review local access and course availability.,SYNTHETIC,True
+jabalpur,automotive & ev,ev service technician,diagnostics,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,automotive & ev,ev service technician,electrical wiring,1,0,0,1,90,2,1,LOCAL SECTOR COVERAGE,An occupation-aligned course exists elsewhere. Review local access and course availability.,SYNTHETIC,True
+jabalpur,automotive & ev,ev service technician,ev charging,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,automotive & ev,ev service technician,maintenance,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+jabalpur,automotive & ev,ev service technician,vehicle maintenance,1,0,0,0,0,2,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,construction,assistant mason,bricklaying,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,construction,assistant mason,concrete mixing,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,construction,assistant mason,construction safety,1,0,0,0,0,2,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,construction,assistant mason,masonry,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,construction,assistant mason,material handling,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,construction,electrician,circuit testing,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,construction,electrician,electrical installation,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,construction,electrician,electrical safety,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,construction,electrician,electrical wiring,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,construction,electrician,maintenance,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,construction,electrician,testing,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+jabalpur,it,data analyst,data cleaning,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,it,data analyst,data visualization,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,it,data analyst,excel,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,it,data analyst,power bi,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,it,data analyst,python,1,0,0,1,115,3,1,LOCAL SECTOR COVERAGE,An occupation-aligned course exists elsewhere. Review local access and course availability.,SYNTHETIC,True
+jabalpur,it,data analyst,sql,1,0,0,0,0,2,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,it,data analyst,statistics,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,it,data analyst,tableau,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,it,software developer,git,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,it,software developer,java,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,it,software developer,javascript,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,it,software developer,python,1,0,0,1,115,3,1,LOCAL SECTOR COVERAGE,An occupation-aligned course exists elsewhere. Review local access and course availability.,SYNTHETIC,True
+jabalpur,it,software developer,rest api,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,it,software developer,software development,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,it,software developer,sql,1,0,0,0,0,2,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,renewable energy,solar o&m technician,electrical wiring,1,0,0,0,0,2,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,renewable energy,solar o&m technician,inverter maintenance,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,renewable energy,solar o&m technician,maintenance,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+jabalpur,renewable energy,solar o&m technician,photovoltaic systems,1,0,0,0,0,2,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,renewable energy,solar o&m technician,solar panel maintenance,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+jabalpur,renewable energy,solar o&m technician,testing,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,automotive & ev,automotive technician,automobile repair,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,automotive & ev,automotive technician,diagnostics,1,0,0,1,95,1,0,LOCAL SECTOR COVERAGE,"Local sector courses exist, but occupation alignment needs review.",SYNTHETIC,True
+pune,automotive & ev,automotive technician,electrical systems,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,automotive & ev,automotive technician,engine diagnostics,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,automotive & ev,automotive technician,maintenance,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+pune,automotive & ev,automotive technician,testing,1,0,0,0,0,2,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,automotive & ev,automotive technician,vehicle maintenance,1,0,0,1,95,2,1,LOCAL SECTOR COVERAGE,An occupation-aligned course exists elsewhere. Review local access and course availability.,SYNTHETIC,True
+pune,automotive & ev,battery systems technician,battery management systems,1,0,0,1,95,2,1,LOCAL SECTOR COVERAGE,An occupation-aligned course exists elsewhere. Review local access and course availability.,SYNTHETIC,True
+pune,automotive & ev,battery systems technician,battery technology,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,automotive & ev,battery systems technician,electrical wiring,1,0,0,1,95,2,1,LOCAL SECTOR COVERAGE,An occupation-aligned course exists elsewhere. Review local access and course availability.,SYNTHETIC,True
+pune,automotive & ev,battery systems technician,lithium-ion batteries,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,automotive & ev,battery systems technician,quality control,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,construction,electrician,circuit testing,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,construction,electrician,electrical installation,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,construction,electrician,electrical safety,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,construction,electrician,electrical wiring,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,construction,electrician,maintenance,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,construction,electrician,testing,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+pune,construction,shuttering carpenter,carpentry,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,construction,shuttering carpenter,concrete construction,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,construction,shuttering carpenter,construction safety,1,0,0,0,0,2,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,construction,shuttering carpenter,formwork,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,construction,shuttering carpenter,shuttering,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,it,cloud support associate,aws,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,it,cloud support associate,cloud computing,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,it,cloud support associate,docker,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,it,cloud support associate,linux,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,it,cloud support associate,networking,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,it,cloud support associate,python,1,0,0,1,120,3,1,LOCAL SECTOR COVERAGE,An occupation-aligned course exists elsewhere. Review local access and course availability.,SYNTHETIC,True
+pune,it,cloud support associate,troubleshooting,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,renewable energy,solar o&m technician,electrical wiring,1,0,0,0,0,2,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,renewable energy,solar o&m technician,inverter maintenance,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,renewable energy,solar o&m technician,maintenance,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+pune,renewable energy,solar o&m technician,photovoltaic systems,1,0,0,0,0,2,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,renewable energy,solar o&m technician,solar panel maintenance,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,renewable energy,solar o&m technician,testing,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,renewable energy,solar pv installer,electrical wiring,1,0,0,0,0,2,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,renewable energy,solar pv installer,inverter installation,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,renewable energy,solar pv installer,photovoltaic systems,1,0,0,0,0,2,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,renewable energy,solar pv installer,solar energy systems,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,renewable energy,solar pv installer,solar panel installation,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,renewable energy,wind turbine technician,electrical systems,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,renewable energy,wind turbine technician,maintenance,1,0,0,0,0,0,0,NO SECTOR COURSE COVERAGE,Investigate whether a suitable sector-specific training course needs to be developed.,SYNTHETIC,True
+pune,renewable energy,wind turbine technician,mechanical systems,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,renewable energy,wind turbine technician,preventive maintenance,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,renewable energy,wind turbine technician,safety inspection,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True
+pune,renewable energy,wind turbine technician,wind turbine maintenance,1,0,0,0,0,1,1,SECTOR COVERAGE OUTSIDE CITY,Review access to occupation-aligned training available in other cities.,SYNTHETIC,True

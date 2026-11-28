@@ -1,0 +1,62 @@
+sector,skill,job_posting_count
+Automotive & EV,automobile repair,3
+Automotive & EV,battery management systems,6
+Automotive & EV,battery technology,3
+Automotive & EV,diagnostics,6
+Automotive & EV,electrical systems,3
+Automotive & EV,electrical wiring,6
+Automotive & EV,engine diagnostics,3
+Automotive & EV,ev charging,3
+Automotive & EV,lithium-ion batteries,3
+Automotive & EV,maintenance,6
+Automotive & EV,quality control,3
+Automotive & EV,testing,3
+Automotive & EV,vehicle maintenance,6
+Construction,bricklaying,3
+Construction,carpentry,3
+Construction,circuit testing,3
+Construction,concrete construction,3
+Construction,concrete mixing,3
+Construction,construction safety,6
+Construction,electrical installation,3
+Construction,electrical safety,3
+Construction,electrical wiring,3
+Construction,formwork,3
+Construction,maintenance,3
+Construction,masonry,3
+Construction,material handling,3
+Construction,shuttering,3
+Construction,testing,3
+IT,aws,3
+IT,cloud computing,3
+IT,data cleaning,3
+IT,data visualization,3
+IT,docker,3
+IT,excel,3
+IT,git,3
+IT,java,3
+IT,javascript,3
+IT,linux,3
+IT,networking,3
+IT,power bi,3
+IT,python,9
+IT,rest api,3
+IT,software development,3
+IT,sql,6
+IT,statistics,3
+IT,tableau,3
+IT,troubleshooting,3
+Renewable Energy,electrical systems,3
+Renewable Energy,electrical wiring,6
+Renewable Energy,inverter installation,3
+Renewable Energy,inverter maintenance,3
+Renewable Energy,maintenance,6
+Renewable Energy,mechanical systems,3
+Renewable Energy,photovoltaic systems,6
+Renewable Energy,preventive maintenance,3
+Renewable Energy,safety inspection,3
+Renewable Energy,solar energy systems,3
+Renewable Energy,solar panel installation,3
+Renewable Energy,solar panel maintenance,3
+Renewable Energy,testing,3
+Renewable Energy,wind turbine maintenance,3

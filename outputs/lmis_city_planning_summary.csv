@@ -1,0 +1,6 @@
+city,occupations_analyzed,average_forecast_demand,increasing_occupations,occupations_with_sector_gaps,occupations_with_alignment_gaps,total_uncovered_skill_combinations,high_priority_occupations
+bengaluru,12,165.25166666666667,1,2,5,2,2
+hyderabad,12,129.2601388888889,1,3,7,3,2
+indore,12,70.15069444444444,4,3,6,3,0
+jabalpur,12,38.24458333333333,4,3,6,3,0
+pune,12,123.67833333333333,2,4,8,4,2

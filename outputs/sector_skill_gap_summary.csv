@@ -1,0 +1,5 @@
+sector,demanded_skill_combinations,exact_occupation_coverage,local_sector_coverage,outside_city_coverage,no_sector_coverage
+automotive & ev,54,5,7,36,6
+construction,48,15,0,30,3
+it,66,7,6,53,0
+renewable energy,51,10,2,33,6

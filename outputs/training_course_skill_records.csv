@@ -1,0 +1,54 @@
+course_id,course_name,city,sector,occupation,skill,available_seats,enrolled_students,completed_students,data_source,is_synthetic
+TR001,Python Programming and Backend Development,indore,it,backend developer,rest api,100,85,70,SYNTHETIC,True
+TR001,Python Programming and Backend Development,indore,it,backend developer,sql,100,85,70,SYNTHETIC,True
+TR001,Python Programming and Backend Development,indore,it,backend developer,git,100,85,70,SYNTHETIC,True
+TR001,Python Programming and Backend Development,indore,it,backend developer,django,100,85,70,SYNTHETIC,True
+TR001,Python Programming and Backend Development,indore,it,backend developer,python,100,85,70,SYNTHETIC,True
+TR001,Python Programming and Backend Development,indore,it,backend developer,flask,100,85,70,SYNTHETIC,True
+TR002,Full Stack Web Development,indore,it,software developer,rest api,120,110,90,SYNTHETIC,True
+TR002,Full Stack Web Development,indore,it,software developer,javascript,120,110,90,SYNTHETIC,True
+TR002,Full Stack Web Development,indore,it,software developer,mongodb,120,110,90,SYNTHETIC,True
+TR002,Full Stack Web Development,indore,it,software developer,html,120,110,90,SYNTHETIC,True
+TR002,Full Stack Web Development,indore,it,software developer,css,120,110,90,SYNTHETIC,True
+TR002,Full Stack Web Development,indore,it,software developer,react,120,110,90,SYNTHETIC,True
+TR002,Full Stack Web Development,indore,it,software developer,node.js,120,110,90,SYNTHETIC,True
+TR003,Data Analytics with Python,pune,it,data analyst,sql,80,65,55,SYNTHETIC,True
+TR003,Data Analytics with Python,pune,it,data analyst,power bi,80,65,55,SYNTHETIC,True
+TR003,Data Analytics with Python,pune,it,data analyst,statistics,80,65,55,SYNTHETIC,True
+TR003,Data Analytics with Python,pune,it,data analyst,excel,80,65,55,SYNTHETIC,True
+TR003,Data Analytics with Python,pune,it,data analyst,python,80,65,55,SYNTHETIC,True
+TR003,Data Analytics with Python,pune,it,data analyst,data visualization,80,65,55,SYNTHETIC,True
+TR003,Data Analytics with Python,pune,it,data analyst,tableau,80,65,55,SYNTHETIC,True
+TR004,Machine Learning Fundamentals,bengaluru,it,machine learning engineer,nlp,60,50,40,SYNTHETIC,True
+TR004,Machine Learning Fundamentals,bengaluru,it,machine learning engineer,tensorflow,60,50,40,SYNTHETIC,True
+TR004,Machine Learning Fundamentals,bengaluru,it,machine learning engineer,machine learning,60,50,40,SYNTHETIC,True
+TR004,Machine Learning Fundamentals,bengaluru,it,machine learning engineer,deep learning,60,50,40,SYNTHETIC,True
+TR004,Machine Learning Fundamentals,bengaluru,it,machine learning engineer,python,60,50,40,SYNTHETIC,True
+TR005,Electric Vehicle Maintenance,indore,automotive & ev,ev technician,electrical wiring,100,90,75,SYNTHETIC,True
+TR005,Electric Vehicle Maintenance,indore,automotive & ev,ev technician,lithium-ion batteries,100,90,75,SYNTHETIC,True
+TR005,Electric Vehicle Maintenance,indore,automotive & ev,ev technician,vehicle maintenance,100,90,75,SYNTHETIC,True
+TR005,Electric Vehicle Maintenance,indore,automotive & ev,ev technician,battery management systems,100,90,75,SYNTHETIC,True
+TR005,Electric Vehicle Maintenance,indore,automotive & ev,ev technician,ev charging,100,90,75,SYNTHETIC,True
+TR006,Automotive Repair and Maintenance,pune,automotive & ev,automotive technician,engine diagnostics,90,75,60,SYNTHETIC,True
+TR006,Automotive Repair and Maintenance,pune,automotive & ev,automotive technician,electrical systems,90,75,60,SYNTHETIC,True
+TR006,Automotive Repair and Maintenance,pune,automotive & ev,automotive technician,vehicle maintenance,90,75,60,SYNTHETIC,True
+TR006,Automotive Repair and Maintenance,pune,automotive & ev,automotive technician,automobile repair,90,75,60,SYNTHETIC,True
+TR007,Civil Construction Technology,jabalpur,construction,civil engineer,autocad,100,80,65,SYNTHETIC,True
+TR007,Civil Construction Technology,jabalpur,construction,civil engineer,construction management,100,80,65,SYNTHETIC,True
+TR007,Civil Construction Technology,jabalpur,construction,civil engineer,surveying,100,80,65,SYNTHETIC,True
+TR007,Civil Construction Technology,jabalpur,construction,civil engineer,estimation,100,80,65,SYNTHETIC,True
+TR007,Civil Construction Technology,jabalpur,construction,civil engineer,structural design,100,80,65,SYNTHETIC,True
+TR008,Construction Site Supervision,indore,construction,site supervisor,material management,70,60,48,SYNTHETIC,True
+TR008,Construction Site Supervision,indore,construction,site supervisor,construction safety,70,60,48,SYNTHETIC,True
+TR008,Construction Site Supervision,indore,construction,site supervisor,labour supervision,70,60,48,SYNTHETIC,True
+TR008,Construction Site Supervision,indore,construction,site supervisor,quality inspection,70,60,48,SYNTHETIC,True
+TR008,Construction Site Supervision,indore,construction,site supervisor,site management,70,60,48,SYNTHETIC,True
+TR009,Solar Installation Technician,jabalpur,renewable energy,solar technician,photovoltaic systems,80,70,58,SYNTHETIC,True
+TR009,Solar Installation Technician,jabalpur,renewable energy,solar technician,electrical wiring,80,70,58,SYNTHETIC,True
+TR009,Solar Installation Technician,jabalpur,renewable energy,solar technician,inverter installation,80,70,58,SYNTHETIC,True
+TR009,Solar Installation Technician,jabalpur,renewable energy,solar technician,solar panel installation,80,70,58,SYNTHETIC,True
+TR010,Renewable Energy Systems,hyderabad,renewable energy,renewable energy engineer,electrical systems,60,50,42,SYNTHETIC,True
+TR010,Renewable Energy Systems,hyderabad,renewable energy,renewable energy engineer,renewable energy technologies,60,50,42,SYNTHETIC,True
+TR010,Renewable Energy Systems,hyderabad,renewable energy,renewable energy engineer,energy management,60,50,42,SYNTHETIC,True
+TR010,Renewable Energy Systems,hyderabad,renewable energy,renewable energy engineer,solar energy systems,60,50,42,SYNTHETIC,True
+TR010,Renewable Energy Systems,hyderabad,renewable energy,renewable energy engineer,system design,60,50,42,SYNTHETIC,True

@@ -1,0 +1,13 @@
+course_id,course_name,city,sector,occupation,covered_skills,available_seats,enrolled_students,completed_students,data_source,is_synthetic
+TR001,Automotive Technician Training Programme,Indore,Automotive & EV,Automotive Technician,"vehicle maintenance,engine diagnostics,electrical systems,automobile repair,testing",85,63,47,SYNTHETIC,True
+TR002,Battery Systems Technician Training Programme,Jabalpur,Automotive & EV,Battery Systems Technician,"battery management systems,lithium-ion batteries,battery technology,electrical wiring,testing,quality control",90,66,49,SYNTHETIC,True
+TR003,EV Service Technician Training Programme,Pune,Automotive & EV,EV Service Technician,"ev charging,electrical wiring,vehicle maintenance,battery management systems,diagnostics",95,69,51,SYNTHETIC,True
+TR004,Assistant Mason Training Programme,Bengaluru,Construction,Assistant Mason,"bricklaying,masonry,concrete mixing,construction safety,material handling",100,72,53,SYNTHETIC,True
+TR005,Electrician Training Programme,Hyderabad,Construction,Electrician,"electrical wiring,electrical installation,circuit testing,electrical safety,maintenance",105,75,55,SYNTHETIC,True
+TR006,Shuttering Carpenter Training Programme,Indore,Construction,Shuttering Carpenter,"formwork,shuttering,carpentry,concrete construction,construction safety",110,78,57,SYNTHETIC,True
+TR007,Cloud Support Associate Training Programme,Jabalpur,IT,Cloud Support Associate,"cloud computing,linux,networking,aws,docker,troubleshooting,python",115,81,59,SYNTHETIC,True
+TR008,Data Analyst Training Programme,Pune,IT,Data Analyst,"python,sql,excel,power bi,tableau,statistics,data visualization,data cleaning",120,84,61,SYNTHETIC,True
+TR009,Software Developer Training Programme,Bengaluru,IT,Software Developer,"java,python,javascript,git,rest api,sql,software development",125,87,63,SYNTHETIC,True
+TR010,Solar O&M Technician Training Programme,Hyderabad,Renewable Energy,Solar O&M Technician,"solar panel maintenance,photovoltaic systems,electrical wiring,inverter maintenance,testing",130,90,65,SYNTHETIC,True
+TR011,Solar PV Installer Training Programme,Indore,Renewable Energy,Solar PV Installer,"solar panel installation,photovoltaic systems,electrical wiring,inverter installation,solar energy systems",135,93,67,SYNTHETIC,True
+TR012,Wind Turbine Technician Training Programme,Jabalpur,Renewable Energy,Wind Turbine Technician,"wind turbine maintenance,mechanical systems,electrical systems,safety inspection,preventive maintenance",140,96,69,SYNTHETIC,True

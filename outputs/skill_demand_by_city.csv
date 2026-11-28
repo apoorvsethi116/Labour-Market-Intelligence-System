@@ -1,0 +1,180 @@
+city,skill,job_posting_count
+Bengaluru,aws,1
+Bengaluru,battery management systems,2
+Bengaluru,battery technology,1
+Bengaluru,bricklaying,1
+Bengaluru,cloud computing,1
+Bengaluru,concrete mixing,1
+Bengaluru,construction safety,1
+Bengaluru,data cleaning,1
+Bengaluru,data visualization,1
+Bengaluru,diagnostics,1
+Bengaluru,docker,1
+Bengaluru,electrical systems,1
+Bengaluru,electrical wiring,2
+Bengaluru,ev charging,1
+Bengaluru,excel,1
+Bengaluru,git,1
+Bengaluru,java,1
+Bengaluru,javascript,1
+Bengaluru,linux,1
+Bengaluru,lithium-ion batteries,1
+Bengaluru,maintenance,2
+Bengaluru,masonry,1
+Bengaluru,material handling,1
+Bengaluru,mechanical systems,1
+Bengaluru,networking,1
+Bengaluru,power bi,1
+Bengaluru,preventive maintenance,1
+Bengaluru,python,3
+Bengaluru,quality control,1
+Bengaluru,rest api,1
+Bengaluru,safety inspection,1
+Bengaluru,software development,1
+Bengaluru,sql,2
+Bengaluru,statistics,1
+Bengaluru,tableau,1
+Bengaluru,troubleshooting,1
+Bengaluru,vehicle maintenance,1
+Bengaluru,wind turbine maintenance,1
+Hyderabad,automobile repair,1
+Hyderabad,bricklaying,1
+Hyderabad,carpentry,1
+Hyderabad,circuit testing,1
+Hyderabad,concrete construction,1
+Hyderabad,concrete mixing,1
+Hyderabad,construction safety,2
+Hyderabad,diagnostics,1
+Hyderabad,electrical installation,1
+Hyderabad,electrical safety,1
+Hyderabad,electrical systems,1
+Hyderabad,electrical wiring,3
+Hyderabad,engine diagnostics,1
+Hyderabad,formwork,1
+Hyderabad,git,1
+Hyderabad,inverter installation,1
+Hyderabad,inverter maintenance,1
+Hyderabad,java,1
+Hyderabad,javascript,1
+Hyderabad,maintenance,3
+Hyderabad,masonry,1
+Hyderabad,material handling,1
+Hyderabad,photovoltaic systems,2
+Hyderabad,python,1
+Hyderabad,rest api,1
+Hyderabad,shuttering,1
+Hyderabad,software development,1
+Hyderabad,solar energy systems,1
+Hyderabad,solar panel installation,1
+Hyderabad,solar panel maintenance,1
+Hyderabad,sql,1
+Hyderabad,testing,3
+Hyderabad,vehicle maintenance,1
+Indore,automobile repair,1
+Indore,aws,1
+Indore,battery management systems,2
+Indore,battery technology,1
+Indore,carpentry,1
+Indore,cloud computing,1
+Indore,concrete construction,1
+Indore,construction safety,1
+Indore,data cleaning,1
+Indore,data visualization,1
+Indore,diagnostics,2
+Indore,docker,1
+Indore,electrical systems,2
+Indore,electrical wiring,3
+Indore,engine diagnostics,1
+Indore,ev charging,1
+Indore,excel,1
+Indore,formwork,1
+Indore,inverter installation,1
+Indore,linux,1
+Indore,lithium-ion batteries,1
+Indore,maintenance,3
+Indore,mechanical systems,1
+Indore,networking,1
+Indore,photovoltaic systems,1
+Indore,power bi,1
+Indore,preventive maintenance,1
+Indore,python,2
+Indore,quality control,1
+Indore,safety inspection,1
+Indore,shuttering,1
+Indore,solar energy systems,1
+Indore,solar panel installation,1
+Indore,sql,1
+Indore,statistics,1
+Indore,tableau,1
+Indore,testing,1
+Indore,troubleshooting,1
+Indore,vehicle maintenance,2
+Indore,wind turbine maintenance,1
+Jabalpur,battery management systems,1
+Jabalpur,bricklaying,1
+Jabalpur,circuit testing,1
+Jabalpur,concrete mixing,1
+Jabalpur,construction safety,1
+Jabalpur,data cleaning,1
+Jabalpur,data visualization,1
+Jabalpur,diagnostics,1
+Jabalpur,electrical installation,1
+Jabalpur,electrical safety,1
+Jabalpur,electrical wiring,3
+Jabalpur,ev charging,1
+Jabalpur,excel,1
+Jabalpur,git,1
+Jabalpur,inverter maintenance,1
+Jabalpur,java,1
+Jabalpur,javascript,1
+Jabalpur,maintenance,3
+Jabalpur,masonry,1
+Jabalpur,material handling,1
+Jabalpur,photovoltaic systems,1
+Jabalpur,power bi,1
+Jabalpur,python,2
+Jabalpur,rest api,1
+Jabalpur,software development,1
+Jabalpur,solar panel maintenance,1
+Jabalpur,sql,2
+Jabalpur,statistics,1
+Jabalpur,tableau,1
+Jabalpur,testing,2
+Jabalpur,vehicle maintenance,1
+Pune,automobile repair,1
+Pune,aws,1
+Pune,battery management systems,1
+Pune,battery technology,1
+Pune,carpentry,1
+Pune,circuit testing,1
+Pune,cloud computing,1
+Pune,concrete construction,1
+Pune,construction safety,1
+Pune,diagnostics,1
+Pune,docker,1
+Pune,electrical installation,1
+Pune,electrical safety,1
+Pune,electrical systems,2
+Pune,electrical wiring,4
+Pune,engine diagnostics,1
+Pune,formwork,1
+Pune,inverter installation,1
+Pune,inverter maintenance,1
+Pune,linux,1
+Pune,lithium-ion batteries,1
+Pune,maintenance,4
+Pune,mechanical systems,1
+Pune,networking,1
+Pune,photovoltaic systems,2
+Pune,preventive maintenance,1
+Pune,python,1
+Pune,quality control,1
+Pune,safety inspection,1
+Pune,shuttering,1
+Pune,solar energy systems,1
+Pune,solar panel installation,1
+Pune,solar panel maintenance,1
+Pune,testing,3
+Pune,troubleshooting,1
+Pune,vehicle maintenance,1
+Pune,wind turbine maintenance,1

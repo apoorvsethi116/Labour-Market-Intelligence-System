@@ -1,0 +1,13 @@
+occupation_id,occupation,sector,skills,data_source,is_synthetic
+OCC001,Automotive Technician,Automotive & EV,"vehicle maintenance,engine diagnostics,electrical systems,automobile repair,testing",SYNTHETIC,True
+OCC002,Battery Systems Technician,Automotive & EV,"battery management systems,lithium-ion batteries,battery technology,electrical wiring,testing,quality control",SYNTHETIC,True
+OCC003,EV Service Technician,Automotive & EV,"ev charging,electrical wiring,vehicle maintenance,battery management systems,diagnostics",SYNTHETIC,True
+OCC004,Assistant Mason,Construction,"bricklaying,masonry,concrete mixing,construction safety,material handling",SYNTHETIC,True
+OCC005,Electrician,Construction,"electrical wiring,electrical installation,circuit testing,electrical safety,maintenance",SYNTHETIC,True
+OCC006,Shuttering Carpenter,Construction,"formwork,shuttering,carpentry,concrete construction,construction safety",SYNTHETIC,True
+OCC007,Cloud Support Associate,IT,"cloud computing,linux,networking,aws,docker,troubleshooting,python",SYNTHETIC,True
+OCC008,Data Analyst,IT,"python,sql,excel,power bi,tableau,statistics,data visualization,data cleaning",SYNTHETIC,True
+OCC009,Software Developer,IT,"java,python,javascript,git,rest api,sql,software development",SYNTHETIC,True
+OCC010,Solar O&M Technician,Renewable Energy,"solar panel maintenance,photovoltaic systems,electrical wiring,inverter maintenance,testing",SYNTHETIC,True
+OCC011,Solar PV Installer,Renewable Energy,"solar panel installation,photovoltaic systems,electrical wiring,inverter installation,solar energy systems",SYNTHETIC,True
+OCC012,Wind Turbine Technician,Renewable Energy,"wind turbine maintenance,mechanical systems,electrical systems,safety inspection,preventive maintenance",SYNTHETIC,True

@@ -1,0 +1,5 @@
+sector,occupations_analyzed,average_forecast_demand,increasing_occupations,occupations_with_sector_gaps,occupations_with_alignment_gaps,total_uncovered_skill_combinations
+automotive & ev,3,78.71455555555555,3,6,9,6
+construction,3,101.65344444444445,0,3,7,3
+it,3,181.13633333333334,2,0,8,0
+renewable energy,3,59.764,7,6,8,6
